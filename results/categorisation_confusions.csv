@@ -1,0 +1,16 @@
+model,correct_account,model_answer,times_over_all_runs
+llama3.2_3b,512,011,12
+llama3.2_3b,507,missing,12
+llama3.2_3b,509,501,9
+llama3.2_3b,506,502,9
+llama3.2_3b,511,missing,9
+llama3.2_3b,506,missing,9
+llama3.2_3b,508,501,6
+llama3.2_3b,508,502,6
+llama3.2_3b,508,missing,6
+llama3.2_3b,503,missing,6
+llama3.2_3b,509,missing,6
+llama3.2_3b,011,505,3
+llama3.2_3b,505,missing,3
+llama3.2_3b,502,missing,3
+llama3.2_3b,501,missing,3

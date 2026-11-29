@@ -1,0 +1,10 @@
+entry_id,error_type,explanation
+LG-100,date_outside_period,
+LG-010,wrong_account,
+LG-038,wrong_account,
+LG-012,vat_calculation,
+LG-030,vat_calculation,
+LG-078,gross_mismatch,
+LG-079,wrong_vat_rate,
+LG-082,vat_calculation,
+LG-100,vat_calculation,

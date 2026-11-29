@@ -1,0 +1,27 @@
+INVOICE                                                                    Invoice no.: INV-2026-0636
+                                                                           Issue date: 2026-10-17
+                                                                           Your order: PO-30488
+
+
+Seller:                                                         Buyer:
+Wodociągi Miejskie Lipno Sp. z o.o.                             Nordwind Trading Sp. z o.o.
+ul. Wodna 1, 87-600 Lipno                                       ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 8920034567                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Water and sewage, October 2026                                       1            232.12            232.12
+
+
+
+                                                                Subtotal: 232.12 PLN
+                                                                VAT 8%: 18.57 PLN
+                                                                TOTAL: 250.69 PLN
+
+Payment due: 2026-11-07 (bank transfer)
+Bank account: PL35 1020 6327 0000 5192 1868 6962
+
+
+This is a fictional invoice created for a research benchmark.
+

@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_025",
+  "timestamp": "2026-11-25T21:59:46",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "FV/813/10/2026",
+    "issue_date": "2026-10-15",
+    "due_date": "2026-10-29",
+    "seller_name": "TechStore Sp. z o.o.",
+    "seller_tax_id": "779-217-89-01",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "779-231-88-45",
+    "currency": "PLN",
+    "net_total": 3650.06,
+    "vat_rate": 23,
+    "vat_amount": 839.51,
+    "gross_total": 4489.57
+  },
+  "raw": "{\n  \"invoice_number\": \"FV/813/10/2026\",\n  \"issue_date\": \"2026-10-15\",\n  \"due_date\": \"2026-10-29\",\n  \"seller_name\": \"TechStore Sp. z o.o.\",\n  \"seller_tax_id\": \"779-217-89-01\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"779-231-88-45\",\n  \"currency\": \"PLN\",\n  \"net_total\": 3650.06,\n  \"vat_rate\": 23,\n  \"vat_amount\": 839.51,\n  \"gross_total\": 4489.57\n}",
+  "metrics": {
+    "wall_time_s": 6.284,
+    "prompt_tokens": 730,
+    "output_tokens": 211,
+    "total_tokens": 1461
+  }
+}

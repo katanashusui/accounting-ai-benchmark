@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_004",
+  "timestamp": "2026-11-25T18:54:21",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "837/2026/S",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-26",
+    "seller_name": "Atrium Office Park Sp. z o.o.",
+    "seller_tax_id": "7781045678",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 9200.0,
+    "vat_rate": 23,
+    "vat_amount": 2116.0,
+    "gross_total": 11316.0
+  },
+  "raw": "{\"invoice_number\":\"837/2026/S\",\"issue_date\":\"2026-10-27\",\"due_date\":\"2026-11-26\",\"seller_name\":\"Atrium Office Park Sp. z o.o.\",\"seller_tax_id\":\"7781045678\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"7792318845\",\"currency\":\"PLN\",\"net_total\":9200.00,\"vat_rate\":23,\"vat_amount\":2116.00,\"gross_total\":11316.00}",
+  "metrics": {
+    "wall_time_s": 1.6,
+    "prompt_tokens": 594,
+    "output_tokens": 481,
+    "total_tokens": 1075
+  }
+}

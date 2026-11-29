@@ -1,0 +1,31 @@
+FAKTURA VAT nr FV/813/10/2026
+Data wystawienia: 15-10-2026                                    Miejsce wystawienia: Poznań
+Data sprzedaży: 15-10-2026
+Zamówienie: PO-44049
+
+Sprzedawca:                                                     Nabywca:
+TechStore Sp. z o.o.                                            Nordwind Trading Sp. z o.o.
+ul. Komputerowa 19, 61-007 Poznań                               ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 779-217-89-01                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Office chair, ergonomic                                              1           1 042,36        1 042,36
+Monitor 27 inch                                                      2           1 303,85        2 607,70
+
+
+
+                                                                Razem netto: 3 650,06 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 839,51 zł
+                                                                Razem brutto: 4 489,57 zł
+
+Termin płatności: 29-10-2026
+Forma płatności: przelew
+Do zapłaty: 4 489,57 zł
+Bank account: PL19 1020 4058 0000 5413 8095 9704
+
+
+This is a fictional invoice created for a research benchmark.
+

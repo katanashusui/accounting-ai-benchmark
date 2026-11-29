@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 3,
+  "task": "invoices",
+  "item": "INV_032",
+  "timestamp": "2026-11-26T13:18:46",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "FV/907/10/2026",
+    "issue_date": "2026-10-19",
+    "due_date": "2026-11-18",
+    "seller_name": "PetroStar Stacja Paliw 214",
+    "seller_tax_id": "972-110-12-34",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "779-231-88-45",
+    "currency": "PLN",
+    "net_total": 607.31,
+    "vat_rate": 23,
+    "vat_amount": 139.68,
+    "gross_total": 746.99
+  },
+  "raw": "{\"invoice_number\":\"FV/907/10/2026\",\"issue_date\":\"2026-10-19\",\"due_date\":\"2026-11-18\",\"seller_name\":\"PetroStar Stacja Paliw 214\",\"seller_tax_id\":\"972-110-12-34\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"779-231-88-45\",\"currency\":\"PLN\",\"net_total\":607.31,\"vat_rate\":23,\"vat_amount\":139.68,\"gross_total\":746.99}",
+  "metrics": {
+    "wall_time_s": 1.098,
+    "prompt_tokens": 656,
+    "output_tokens": 378,
+    "total_tokens": 1034
+  }
+}

@@ -1,0 +1,13 @@
+model,template,field_accuracy
+gemini-3.8-flash,English,1.0
+gemini-3.8-flash,Polish,1.0
+gemini-3.8-flash,European number/date format,1.0
+gemini-3.8-flash,"Foreign EUR, reverse charge",1.0
+gpt-oss-120b,English,1.0
+gpt-oss-120b,Polish,1.0
+gpt-oss-120b,European number/date format,1.0
+gpt-oss-120b,"Foreign EUR, reverse charge",1.0
+llama3.2_3b,English,0.9722
+llama3.2_3b,Polish,0.994
+llama3.2_3b,European number/date format,0.963
+llama3.2_3b,"Foreign EUR, reverse charge",1.0

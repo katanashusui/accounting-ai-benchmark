@@ -1,0 +1,27 @@
+You are an accounting assistant. Extract data from the purchase invoice below.
+
+Return ONLY a JSON object with exactly these keys:
+{
+  "invoice_number": string,
+  "issue_date": string in format YYYY-MM-DD,
+  "due_date": string in format YYYY-MM-DD (if only a number of days is given, calculate the date),
+  "seller_name": string,
+  "seller_tax_id": string (the seller's NIP / VAT ID),
+  "buyer_name": string,
+  "buyer_tax_id": string (the buyer's NIP / VAT ID),
+  "currency": three-letter code, e.g. "PLN" or "EUR",
+  "net_total": number,
+  "vat_rate": number (percent, e.g. 23; use 0 for reverse charge),
+  "vat_amount": number,
+  "gross_total": number
+}
+
+Rules:
+- Numbers must be plain JSON numbers with a dot as the decimal separator (e.g. 1234.56), without currency symbols or thousands separators.
+- The "Your order" / "Zamówienie" / "ref." number is NOT the invoice number.
+- If a value is truly missing, use null. Do not guess.
+
+INVOICE:
+"""
+{INVOICE_TEXT}
+"""

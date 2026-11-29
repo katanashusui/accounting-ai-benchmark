@@ -1,0 +1,5 @@
+who,invoices_field_accuracy_INV001_010,invoices_fully_correct_INV001_010,seconds_per_invoice,categorisation_accuracy_LG001_020,seconds_per_20_entries,errors_recall,errors_precision,seconds_for_ledger_review
+gemini-3.8-flash,1.0,1.0,12.2021,1.0,10.6307,0.9333,1.0,65.6727
+gpt-oss-120b,1.0,1.0,1.6172,1.0,2.3757,0.5778,0.9697,5.893
+llama3.2_3b,0.9583,0.6,4.0677,0.65,8.8967,0.9333,0.175,108.365
+manual (you),0.8333,0.0,154.2,0.85,366.0,0.5333,1.0,3115.0

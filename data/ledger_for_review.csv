@@ -1,0 +1,101 @@
+entry_id,posting_date,document_no,vendor,description,net,vat_rate,vat,gross,account
+LG-001,2026-10-01,F/3544/2026,Audit Expert Sp. z o.o.,"Tax advisory, VAT consultation",2188.75,23,503.41,2692.16,509
+LG-002,2026-10-01,FV/1884/2026,AutoSerwis Kowal,"Winter tyres, set of 4, with fitting",2429.38,23,558.76,2988.14,508
+LG-003,2026-10-01,FV/7752/2026,PetroStar Stacja Paliw 214,"Diesel fuel ON, litres",929.36,23,213.75,1143.11,508
+LG-004,2026-10-01,INV/5546/2026,TechStore Sp. z o.o.,Multifunction production printer,12253.41,23,2818.28,15071.69,011
+LG-005,2026-10-02,F/5851/2026,Atrium Office Park Sp. z o.o.,"Office rent, October 2026",8000.00,23,1840.00,9840.00,503
+LG-006,2026-10-02,F/7146/2026,Audit Expert Sp. z o.o.,"Tax advisory, VAT consultation",2010.80,23,462.48,2473.28,509
+LG-007,2026-10-02,FV/1425/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1489.68,23,342.63,1832.31,511
+LG-008,2026-10-02,FV/2652/2026,Restauracja Pod Lipami,Catering for client meeting,946.39,8,75.71,1022.10,507
+LG-009,2026-10-02,FV/9951/2026,Audit Expert Sp. z o.o.,"Tax advisory, VAT consultation",1829.89,23,420.87,2250.76,509
+LG-010,2026-10-02,INV/5418/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",646.87,8,51.75,698.62,507
+LG-011,2026-10-03,F/210/2026,PetroStar Stacja Paliw 214,"Diesel fuel ON, litres",602.50,23,138.58,741.08,508
+LG-012,2026-10-03,F/4704/2026,TechStore Sp. z o.o.,Multifunction production printer,12131.06,23,2768.05,14899.11,011
+LG-013,2026-10-03,F/8080/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",775.83,8,62.07,837.90,506
+LG-014,2026-10-04,F/4280/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",767.27,8,61.38,828.65,506
+LG-015,2026-10-05,F/4243/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",385.28,8,30.82,416.10,502
+LG-016,2026-10-05,F/6219/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",317.79,8,25.42,343.21,502
+LG-017,2026-10-05,FV/4780/2026,AdVista Media Sp. z o.o.,"Printing of 2,000 flyers",497.19,23,114.35,611.54,510
+LG-018,2026-10-05,FV/7075/2026,AutoSerwis Kowal,"Winter tyres, set of 4, with fitting",1858.36,23,427.42,2285.78,508
+LG-019,2026-10-06,FV/9067/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1755.34,23,403.73,2159.07,511
+LG-020,2026-10-07,F/1830/2026,Wydawnictwo Ekonomiczne Sp. z o.o.,Book: International Financial Reporting Standards 2026,199.06,5,9.95,209.01,511
+LG-021,2026-10-07,FV/6636/2026,BiuroMax Sp. z o.o.,"Ballpoint pens, pack of 50",44.39,23,10.21,54.60,501
+LG-022,2026-10-07,INV/2887/2026,TechStore Sp. z o.o.,Multifunction production printer,13235.42,23,3044.15,16369.57,011
+LG-023,2026-10-07,INV/9204/2026,PolRail Express S.A.,"Train ticket Poznań - Warszawa, return",305.15,8,24.41,329.56,506
+LG-024,2026-10-08,INV/437/2026,PolRail Express S.A.,"Train ticket Poznań - Warszawa, return",291.38,8,23.31,314.69,506
+LG-025,2026-10-09,F/6464/2026,Atrium Office Park Sp. z o.o.,"Service charge, October 2026",1200.00,23,276.00,1476.00,503
+LG-026,2026-10-09,FV/3065/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1788.01,23,411.24,2199.25,511
+LG-027,2026-10-09,FV/3940/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1458.23,23,335.39,1793.62,511
+LG-028,2026-10-09,FV/8509/2026,PolRail Express S.A.,"Train ticket Poznań - Warszawa, return",244.71,8,19.58,264.29,506
+LG-029,2026-10-09,INV/3928/2026,TechStore Sp. z o.o.,Multifunction production printer,14734.95,23,3389.04,18123.99,011
+LG-030,2026-10-10,F/5827/2026,EnerTech Polska S.A.,"Electricity, October 2026, office",1046.23,23,207.84,1254.07,502
+LG-031,2026-10-10,F/6125/2026,EnerTech Polska S.A.,"Electricity distribution fee, October 2026",668.86,23,153.84,822.70,502
+LG-032,2026-10-10,F/8565/2026,EnerTech Polska S.A.,"Electricity, October 2026, office",1471.60,23,338.47,1810.07,502
+LG-033,2026-10-10,FV/2306/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",248.13,8,19.85,267.98,502
+LG-034,2026-10-10,FV/5394/2026,BiuroMax Sp. z o.o.,"Toner cartridge, black",313.59,23,72.13,385.72,501
+LG-035,2026-10-10,FV/8398/2026,PetroStar Stacja Paliw 214,"Diesel fuel ON, litres",868.36,23,199.72,1068.08,508
+LG-036,2026-10-10,INV/2931/2026,BiuroMax Sp. z o.o.,"Ballpoint pens, pack of 50",41.33,23,9.51,50.84,501
+LG-037,2026-10-10,INV/4638/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",666.48,8,53.32,719.80,506
+LG-038,2026-10-10,INV/4790/2026,TechStore Sp. z o.o.,"Server, rack-mounted, 2 x CPU, 128 GB RAM",19683.21,23,4527.14,24210.35,512
+LG-039,2026-10-10,INV/6845/2026,Atrium Office Park Sp. z o.o.,"Service charge, October 2026",1200.00,23,276.00,1476.00,503
+LG-040,2026-10-11,F/9273/2026,BiuroMax Sp. z o.o.,"Ballpoint pens, pack of 50",42.41,23,9.75,52.16,501
+LG-041,2026-10-11,INV/5103/2026,Atrium Office Park Sp. z o.o.,"Service charge, October 2026",1200.00,23,276.00,1476.00,503
+LG-042,2026-10-12,F/5232/2026,Wydawnictwo Ekonomiczne Sp. z o.o.,Book: International Financial Reporting Standards 2026,202.76,5,10.14,212.90,511
+LG-043,2026-10-13,FV/1169/2026,CloudSoft Solutions Sp. z o.o.,"IT support, 6 hours",867.43,23,199.51,1066.94,505
+LG-044,2026-10-13,FV/3164/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",184.60,8,14.77,199.37,502
+LG-045,2026-10-13,FV/7433/2026,TechStore Sp. z o.o.,"Server, rack-mounted, 2 x CPU, 128 GB RAM",16166.09,23,3718.20,19884.29,011
+LG-046,2026-10-13,FV/8503/2026,TechStore Sp. z o.o.,"Laptop 14 inch, 16 GB RAM",5001.51,23,1150.35,6151.86,512
+LG-047,2026-10-13,INV/1643/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",649.88,8,51.99,701.87,506
+LG-048,2026-10-13,INV/2152/2026,EnerTech Polska S.A.,"Electricity, October 2026, office",926.38,23,213.07,1139.45,502
+LG-049,2026-10-13,INV/2931/2026,BiuroMax Sp. z o.o.,"Ballpoint pens, pack of 50",41.33,23,9.51,50.84,501
+LG-050,2026-10-13,INV/8135/2026,TechStore Sp. z o.o.,Monitor 27 inch,1066.87,23,245.38,1312.25,512
+LG-051,2026-10-14,F/7215/2026,Kancelaria Prawna Nowicki i Wspólnicy,"Legal advice, contract review",1875.88,23,431.45,2307.33,509
+LG-052,2026-10-14,F/8065/2026,TechStore Sp. z o.o.,Multifunction production printer,15035.77,23,3458.23,18494.00,011
+LG-053,2026-10-14,F/8780/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",751.44,8,60.12,811.56,506
+LG-054,2026-10-14,FV/4865/2026,CloudSoft Solutions Sp. z o.o.,"Accounting software licence, monthly",390.00,23,89.70,479.70,505
+LG-055,2026-10-15,FV/5083/2026,NetLink Telecom S.A.,"Mobile subscription, 6 lines, October 2026",499.98,23,115.00,614.98,504
+LG-056,2026-10-15,FV/9630/2026,EnerTech Polska S.A.,"Electricity, October 2026, office",974.26,23,224.08,1198.34,502
+LG-057,2026-10-17,F/1334/2026,EnerTech Polska S.A.,"Electricity distribution fee, October 2026",409.22,23,94.12,503.34,502
+LG-058,2026-10-17,F/7215/2026,Kancelaria Prawna Nowicki i Wspólnicy,"Legal advice, contract review",1875.88,23,431.45,2307.33,509
+LG-059,2026-10-18,INV/1134/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1873.70,23,430.95,2304.65,511
+LG-060,2026-10-18,INV/2727/2026,AdVista Media Sp. z o.o.,"Printing of 2,000 flyers",506.76,23,116.55,623.31,510
+LG-061,2026-10-18,INV/7950/2026,Restauracja Pod Lipami,Catering for client meeting,1431.76,8,114.54,1546.30,507
+LG-062,2026-10-19,F/3759/2026,AutoSerwis Kowal,"Winter tyres, set of 4, with fitting",2483.19,23,571.13,3054.32,508
+LG-063,2026-10-19,F/7108/2026,Atrium Office Park Sp. z o.o.,"Office rent, October 2026",8000.00,23,1840.00,9840.00,503
+LG-064,2026-10-19,F/8238/2026,Wydawnictwo Ekonomiczne Sp. z o.o.,"Book: VAT in Practice, 2026 edition",191.64,5,9.58,201.22,511
+LG-065,2026-10-19,FV/3203/2026,Restauracja Pod Lipami,Catering for client meeting,1133.91,8,90.71,1224.62,507
+LG-066,2026-10-19,FV/380/2026,Wydawnictwo Ekonomiczne Sp. z o.o.,Book: International Financial Reporting Standards 2026,200.28,23,46.06,246.34,511
+LG-067,2026-10-20,F/5086/2026,Restauracja Pod Lipami,"Business lunch, 4 persons",547.12,8,43.77,590.89,507
+LG-068,2026-10-20,INV/8540/2026,CloudSoft Solutions Sp. z o.o.,"Cloud server hosting, October 2026",836.28,23,192.34,1028.62,504
+LG-069,2026-10-21,F/515/2026,PolRail Express S.A.,"Train ticket Poznań - Warszawa, return",225.51,8,18.04,243.55,506
+LG-070,2026-10-21,F/5805/2026,Atrium Office Park Sp. z o.o.,"Office rent, October 2026",8000.00,23,1840.00,9840.00,503
+LG-071,2026-10-21,F/9303/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",332.23,8,26.58,358.81,502
+LG-072,2026-10-22,INV/1342/2026,Kancelaria Prawna Nowicki i Wspólnicy,"Legal advice, contract review",1860.76,23,427.97,2288.73,509
+LG-073,2026-10-22,INV/1968/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1416.02,23,325.68,1741.70,511
+LG-074,2026-10-22,INV/3396/2026,BiuroMax Sp. z o.o.,"Toner cartridge, black",197.27,23,45.37,242.64,501
+LG-075,2026-10-23,FV/4021/2026,Restauracja Pod Lipami,"Business lunch, 4 persons",396.74,8,31.74,428.48,507
+LG-076,2026-10-23,FV/4509/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",712.91,8,57.03,769.94,506
+LG-077,2026-10-23,INV/1342/2026,Kancelaria Prawna Nowicki i Wspólnicy,"Legal advice, contract review",1860.76,23,427.97,2288.73,509
+LG-078,2026-10-23,INV/6694/2026,PetroStar Stacja Paliw 214,"Diesel fuel ON, litres",702.74,23,161.63,819.37,508
+LG-079,2026-10-24,F/3944/2026,PolRail Express S.A.,"Train ticket Poznań - Warszawa, return",253.32,23,58.26,311.58,506
+LG-080,2026-10-24,F/5909/2026,TechStore Sp. z o.o.,Multifunction production printer,15312.20,23,3521.81,18834.01,011
+LG-081,2026-10-24,FV/1236/2026,PetroStar Stacja Paliw 214,"Diesel fuel ON, litres",900.48,23,207.11,1107.59,508
+LG-082,2026-10-25,F/8904/2026,Hotel Zielona Brama,"Accommodation, 2 nights, single room",754.89,8,-9.26,745.63,506
+LG-083,2026-10-25,FV/4702/2026,Kancelaria Prawna Nowicki i Wspólnicy,"Legal advice, contract review",2211.73,23,508.70,2720.43,509
+LG-084,2026-10-25,FV/5493/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",176.23,8,14.10,190.33,502
+LG-085,2026-10-26,F/4921/2026,TechStore Sp. z o.o.,Monitor 27 inch,1126.00,23,258.98,1384.98,512
+LG-086,2026-10-26,FV/2537/2026,Restauracja Pod Lipami,Catering for client meeting,1000.47,8,80.04,1080.51,507
+LG-087,2026-10-26,INV/1603/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",388.85,8,31.11,419.96,502
+LG-088,2026-10-27,FV/1896/2026,TechStore Sp. z o.o.,"Laptop 14 inch, 16 GB RAM",4071.30,23,936.40,5007.70,512
+LG-089,2026-10-27,FV/5499/2026,AdVista Media Sp. z o.o.,"Online advertising campaign, October 2026",3567.24,23,820.47,4387.71,510
+LG-090,2026-10-27,FV/7776/2026,TechStore Sp. z o.o.,"Server, rack-mounted, 2 x CPU, 128 GB RAM",20756.21,23,4773.93,25530.14,011
+LG-091,2026-10-28,F/1114/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1734.06,23,398.83,2132.89,511
+LG-092,2026-10-28,F/8032/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",157.06,8,12.56,169.62,502
+LG-093,2026-10-28,INV/7559/2026,SkillUp Academy Sp. z o.o.,"Training course: Excel for accountants, 2 days",1718.64,23,395.29,2203.93,511
+LG-094,2026-10-29,F/9427/2026,NetLink Telecom S.A.,"Fibre internet 1 Gb/s, October 2026",250.00,23,57.50,307.50,504
+LG-095,2026-10-29,FV/1645/2026,Atrium Office Park Sp. z o.o.,"Office rent, October 2026",8000.00,23,1840.00,9840.00,503
+LG-096,2026-10-30,FV/4616/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",267.20,8,21.38,288.58,502
+LG-097,2026-10-30,INV/9217/2026,EnerTech Polska S.A.,"Electricity distribution fee, October 2026",486.17,23,111.82,597.99,502
+LG-098,2026-10-31,F/1157/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",190.82,8,15.27,206.09,502
+LG-099,2026-10-31,FV/444/2026,Atrium Office Park Sp. z o.o.,"Service charge, October 2026",1200.00,23,276.00,1476.00,503
+LG-100,2026-11-03,INV/5640/2026,Wodociągi Miejskie Lipno Sp. z o.o.,"Water and sewage, October 2026",271.78,8,21.74,293.52,502

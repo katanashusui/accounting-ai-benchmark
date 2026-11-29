@@ -1,0 +1,90 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 1,
+  "task": "errors",
+  "item": "ledger",
+  "timestamp": "2026-11-25T22:03:56",
+  "parse_ok": true,
+  "parsed": {
+    "errors": [
+      {
+        "entry_id": "LG-010",
+        "error_type": "wrong_account",
+        "explanation": "Hotel accommodation was posted to account 507 (Meals and entertainment) instead of 506 (Travel and accommodation)."
+      },
+      {
+        "entry_id": "LG-012",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount 2768.05 does not equal 23% of net amount 12131.06 (expected 2790.14)."
+      },
+      {
+        "entry_id": "LG-030",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount 207.84 does not equal 23% of net amount 1046.23 (expected 240.63)."
+      },
+      {
+        "entry_id": "LG-038",
+        "error_type": "wrong_account",
+        "explanation": "Equipment with net value of 19683.21 PLN (10,000.00 PLN or more) was posted to account 512 instead of 011 (Fixed assets)."
+      },
+      {
+        "entry_id": "LG-049",
+        "error_type": "duplicate",
+        "explanation": "Duplicate of entry LG-036 (same vendor BiuroMax Sp. z o.o., document INV/2931/2026, and amounts)."
+      },
+      {
+        "entry_id": "LG-058",
+        "error_type": "duplicate",
+        "explanation": "Duplicate of entry LG-051 (same vendor Kancelaria Prawna Nowicki i Wspólnicy, document F/7215/2026, and amounts)."
+      },
+      {
+        "entry_id": "LG-066",
+        "error_type": "wrong_vat_rate",
+        "explanation": "VAT rate for books should be 5%, but 23% was applied."
+      },
+      {
+        "entry_id": "LG-068",
+        "error_type": "wrong_account",
+        "explanation": "Cloud server hosting was posted to account 504 (Telecom and internet) instead of 505 (Software and IT services)."
+      },
+      {
+        "entry_id": "LG-077",
+        "error_type": "duplicate",
+        "explanation": "Duplicate of entry LG-072 (same vendor Kancelaria Prawna Nowicki i Wspólnicy, document INV/1342/2026, and amounts)."
+      },
+      {
+        "entry_id": "LG-078",
+        "error_type": "gross_mismatch",
+        "explanation": "Gross amount 819.37 does not equal net (702.74) + VAT (161.63) which is 864.37."
+      },
+      {
+        "entry_id": "LG-079",
+        "error_type": "wrong_vat_rate",
+        "explanation": "VAT rate for passenger transport (train tickets) should be 8%, but 23% was applied."
+      },
+      {
+        "entry_id": "LG-082",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount -9.26 does not equal 8% of net amount 754.89 (expected 60.39)."
+      },
+      {
+        "entry_id": "LG-093",
+        "error_type": "gross_mismatch",
+        "explanation": "Gross amount 2203.93 does not equal net (1718.64) + VAT (395.29) which is 2113.93."
+      },
+      {
+        "entry_id": "LG-100",
+        "error_type": "date_outside_period",
+        "explanation": "Posting date 2026-11-03 is outside the audit period of October 2026."
+      }
+    ]
+  },
+  "raw": "{\n  \"errors\": [\n    {\n      \"entry_id\": \"LG-010\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Hotel accommodation was posted to account 507 (Meals and entertainment) instead of 506 (Travel and accommodation).\"\n    },\n    {\n      \"entry_id\": \"LG-012\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT amount 2768.05 does not equal 23% of net amount 12131.06 (expected 2790.14).\"\n    },\n    {\n      \"entry_id\": \"LG-030\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT amount 207.84 does not equal 23% of net amount 1046.23 (expected 240.63).\"\n    },\n    {\n      \"entry_id\": \"LG-038\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Equipment with net value of 19683.21 PLN (10,000.00 PLN or more) was posted to account 512 instead of 011 (Fixed assets).\"\n    },\n    {\n      \"entry_id\": \"LG-049\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Duplicate of entry LG-036 (same vendor BiuroMax Sp. z o.o., document INV/2931/2026, and amounts).\"\n    },\n    {\n      \"entry_id\": \"LG-058\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Duplicate of entry LG-051 (same vendor Kancelaria Prawna Nowicki i Wspólnicy, document F/7215/2026, and amounts).\"\n    },\n    {\n      \"entry_id\": \"LG-066\",\n      \"error_type\": \"wrong_vat_rate\",\n      \"explanation\": \"VAT rate for books should be 5%, but 23% was applied.\"\n    },\n    {\n      \"entry_id\": \"LG-068\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Cloud server hosting was posted to account 504 (Telecom and internet) instead of 505 (Software and IT services).\"\n    },\n    {\n      \"entry_id\": \"LG-077\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Duplicate of entry LG-072 (same vendor Kancelaria Prawna Nowicki i Wspólnicy, document INV/1342/2026, and amounts).\"\n    },\n    {\n      \"entry_id\": \"LG-078\",\n      \"error_type\": \"gross_mismatch\",\n      \"explanation\": \"Gross amount 819.37 does not equal net (702.74) + VAT (161.63) which is 864.37.\"\n    },\n    {\n      \"entry_id\": \"LG-079\",\n      \"error_type\": \"wrong_vat_rate\",\n      \"explanation\": \"VAT rate for passenger transport (train tickets) should be 8%, but 23% was applied.\"\n    },\n    {\n      \"entry_id\": \"LG-082\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT amount -9.26 does not equal 8% of net amount 754.89 (expected 60.39).\"\n    },\n    {\n      \"entry_id\": \"LG-093\",\n      \"error_type\": \"gross_mismatch\",\n      \"explanation\": \"Gross amount 2203.93 does not equal net (1718.64) + VAT (395.29) which is 2113.93.\"\n    },\n    {\n      \"entry_id\": \"LG-100\",\n      \"error_type\": \"date_outside_period\",\n      \"explanation\": \"Posting date 2026-11-03 is outside the audit period of October 2026.\"\n    }\n  ]\n}",
+  "metrics": {
+    "wall_time_s": 66.529,
+    "prompt_tokens": 8338,
+    "output_tokens": 1023,
+    "total_tokens": 19408
+  }
+}

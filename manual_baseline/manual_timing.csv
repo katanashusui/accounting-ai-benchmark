@@ -1,0 +1,4 @@
+task,start_time,end_time,items_completed,notes
+invoices,13:46:49,14:12:31,10,"INV_001-INV_010 from PDFs; one practice invoice (INV_011) beforehand, untimed"
+categorise,14:17:24,14:23:30,20,LG-001-LG-020
+errors,14:27:57,15:19:52,100,whole ledger; 45-min limit; stop reported at 15:19:52

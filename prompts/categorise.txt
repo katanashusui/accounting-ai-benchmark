@@ -1,0 +1,12 @@
+You are an accounting assistant. Assign each purchase-ledger entry below to exactly one account from the chart of accounts.
+
+CHART OF ACCOUNTS (account, name, use for):
+{CHART_OF_ACCOUNTS}
+
+Important rule: equipment with a net value of 10,000.00 PLN or more per item goes to 011 (Fixed assets); equipment below 10,000.00 PLN goes to 512 (Low-value equipment).
+
+ENTRIES (entry_id, vendor, description, net amount in PLN):
+{ENTRIES}
+
+Return ONLY a JSON object of this form, with one item for every entry above:
+{"assignments": [{"entry_id": "LG-001", "account": "501"}, ...]}

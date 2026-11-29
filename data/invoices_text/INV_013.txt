@@ -1,0 +1,28 @@
+INVOICE                                                                    Invoice no.: INV-2026-0715
+                                                                           Issue date: 2026-10-07
+                                                                           Your order: PO-53579
+
+
+Seller:                                                         Buyer:
+Restauracja Pod Lipami                                          Nordwind Trading Sp. z o.o.
+ul. Lipowa 9, 61-003 Poznań                                     ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 7831090123                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Catering for client meeting                                          1            1,080.94          1,080.94
+Business lunch, 4 persons                                            1            447.22            447.22
+
+
+
+                                                                Subtotal: 1,528.16 PLN
+                                                                VAT 8%: 122.25 PLN
+                                                                TOTAL: 1,650.41 PLN
+
+Payment due: 2026-10-28 (bank transfer)
+Bank account: PL78 1020 8460 0000 6197 8991 6072
+
+
+This is a fictional invoice created for a research benchmark.
+

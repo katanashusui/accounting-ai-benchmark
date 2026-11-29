@@ -1,0 +1,100 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 3,
+  "task": "categorise",
+  "item": "batch_1",
+  "timestamp": "2026-11-25T22:17:54",
+  "parse_ok": true,
+  "parsed": {
+    "assignments": [
+      {
+        "entry_id": "LG-001",
+        "account": "509"
+      },
+      {
+        "entry_id": "LG-002",
+        "account": "508"
+      },
+      {
+        "entry_id": "LG-003",
+        "account": "508"
+      },
+      {
+        "entry_id": "LG-004",
+        "account": "011"
+      },
+      {
+        "entry_id": "LG-005",
+        "account": "503"
+      },
+      {
+        "entry_id": "LG-006",
+        "account": "509"
+      },
+      {
+        "entry_id": "LG-007",
+        "account": "511"
+      },
+      {
+        "entry_id": "LG-008",
+        "account": "507"
+      },
+      {
+        "entry_id": "LG-009",
+        "account": "509"
+      },
+      {
+        "entry_id": "LG-010",
+        "account": "506"
+      },
+      {
+        "entry_id": "LG-011",
+        "account": "508"
+      },
+      {
+        "entry_id": "LG-012",
+        "account": "011"
+      },
+      {
+        "entry_id": "LG-013",
+        "account": "506"
+      },
+      {
+        "entry_id": "LG-014",
+        "account": "506"
+      },
+      {
+        "entry_id": "LG-015",
+        "account": "502"
+      },
+      {
+        "entry_id": "LG-016",
+        "account": "502"
+      },
+      {
+        "entry_id": "LG-017",
+        "account": "510"
+      },
+      {
+        "entry_id": "LG-018",
+        "account": "508"
+      },
+      {
+        "entry_id": "LG-019",
+        "account": "511"
+      },
+      {
+        "entry_id": "LG-020",
+        "account": "511"
+      }
+    ]
+  },
+  "raw": "{\n  \"assignments\": [\n    {\n      \"entry_id\": \"LG-001\",\n      \"account\": \"509\"\n    },\n    {\n      \"entry_id\": \"LG-002\",\n      \"account\": \"508\"\n    },\n    {\n      \"entry_id\": \"LG-003\",\n      \"account\": \"508\"\n    },\n    {\n      \"entry_id\": \"LG-004\",\n      \"account\": \"011\"\n    },\n    {\n      \"entry_id\": \"LG-005\",\n      \"account\": \"503\"\n    },\n    {\n      \"entry_id\": \"LG-006\",\n      \"account\": \"509\"\n    },\n    {\n      \"entry_id\": \"LG-007\",\n      \"account\": \"511\"\n    },\n    {\n      \"entry_id\": \"LG-008\",\n      \"account\": \"507\"\n    },\n    {\n      \"entry_id\": \"LG-009\",\n      \"account\": \"509\"\n    },\n    {\n      \"entry_id\": \"LG-010\",\n      \"account\": \"506\"\n    },\n    {\n      \"entry_id\": \"LG-011\",\n      \"account\": \"508\"\n    },\n    {\n      \"entry_id\": \"LG-012\",\n      \"account\": \"011\"\n    },\n    {\n      \"entry_id\": \"LG-013\",\n      \"account\": \"506\"\n    },\n    {\n      \"entry_id\": \"LG-014\",\n      \"account\": \"506\"\n    },\n    {\n      \"entry_id\": \"LG-015\",\n      \"account\": \"502\"\n    },\n    {\n      \"entry_id\": \"LG-016\",\n      \"account\": \"502\"\n    },\n    {\n      \"entry_id\": \"LG-017\",\n      \"account\": \"510\"\n    },\n    {\n      \"entry_id\": \"LG-018\",\n      \"account\": \"508\"\n    },\n    {\n      \"entry_id\": \"LG-019\",\n      \"account\": \"511\"\n    },\n    {\n      \"entry_id\": \"LG-020\",\n      \"account\": \"511\"\n    }\n  ]\n}",
+  "metrics": {
+    "wall_time_s": 9.403,
+    "prompt_tokens": 1072,
+    "output_tokens": 612,
+    "total_tokens": 2483
+  }
+}

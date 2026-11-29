@@ -1,0 +1,33 @@
+{
+  "model": "llama3.2:3b",
+  "backend": "ollama",
+  "run": 3,
+  "task": "invoices",
+  "item": "INV_031",
+  "timestamp": "2026-11-20T08:01:37",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "DH-26-00473",
+    "issue_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "seller_name": "DataHub Analytics GmbH",
+    "seller_tax_id": "DE318273645",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "PL7792318845",
+    "currency": "EUR",
+    "net_total": 502.24,
+    "vat_rate": 0,
+    "vat_amount": 0,
+    "gross_total": 502.24
+  },
+  "raw": "{\"invoice_number\": \"DH-26-00473\", \"issue_date\": \"2026-10-26\", \"due_date\": \"2026-11-09\", \"seller_name\": \"DataHub Analytics GmbH\", \"seller_tax_id\": \"DE318273645\", \"buyer_name\": \"Nordwind Trading Sp. z o.o.\", \"buyer_tax_id\": \"PL7792318845\", \"currency\": \"EUR\", \"net_total\": 502.24, \"vat_rate\": 0, \"vat_amount\": 0, \"gross_total\": 502.24}",
+  "metrics": {
+    "wall_time_s": 3.944,
+    "load_s": 0.007,
+    "prompt_tokens": 526,
+    "prompt_eval_s": 0.624,
+    "output_tokens": 123,
+    "generation_s": 3.229,
+    "tokens_per_s": 38.09
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_017",
+  "timestamp": "2026-11-25T21:58:40",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0130",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "seller_name": "NetLink Telecom S.A.",
+    "seller_tax_id": "5250056789",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 250.0,
+    "vat_rate": 23,
+    "vat_amount": 57.5,
+    "gross_total": 307.5
+  },
+  "raw": "{\n  \"invoice_number\": \"INV-2026-0130\",\n  \"issue_date\": \"2026-10-27\",\n  \"due_date\": \"2026-11-10\",\n  \"seller_name\": \"NetLink Telecom S.A.\",\n  \"seller_tax_id\": \"5250056789\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"7792318845\",\n  \"currency\": \"PLN\",\n  \"net_total\": 250.0,\n  \"vat_rate\": 23,\n  \"vat_amount\": 57.5,\n  \"gross_total\": 307.5\n}",
+  "metrics": {
+    "wall_time_s": 3.826,
+    "prompt_tokens": 625,
+    "output_tokens": 196,
+    "total_tokens": 1009
+  }
+}

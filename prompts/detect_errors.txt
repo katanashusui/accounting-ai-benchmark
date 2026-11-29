@@ -1,0 +1,18 @@
+You are an auditor reviewing a company's purchase ledger for October 2026 (period 2026-10-01 to 2026-10-31). Find the entries that contain errors.
+
+Possible error types (use exactly these names):
+- "duplicate": the same purchase is recorded twice (same vendor, document number and amounts). Report the LATER entry.
+- "vat_calculation": the VAT amount is not equal to net x VAT rate (allow 0.01 rounding difference).
+- "gross_mismatch": the gross amount is not equal to net + VAT (allow 0.01 rounding difference).
+- "wrong_vat_rate": the VAT rate does not match the type of purchase. Rates in this company: books 5%; hotel accommodation, passenger transport (train tickets), restaurant meals and catering 8%; water supply 8%; everything else 23%.
+- "wrong_account": the entry is posted to an account that does not fit its description (see the chart of accounts; equipment with net value of 10,000.00 PLN or more is 011, below that 512).
+- "date_outside_period": the posting date is outside October 2026.
+
+CHART OF ACCOUNTS (account, name, use for):
+{CHART_OF_ACCOUNTS}
+
+LEDGER (CSV):
+{LEDGER}
+
+Return ONLY a JSON object of this form. List only entries that have an error; if an entry has no error, do not list it:
+{"errors": [{"entry_id": "LG-001", "error_type": "vat_calculation", "explanation": "short reason"}, ...]}

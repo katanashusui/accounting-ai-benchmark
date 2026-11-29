@@ -1,0 +1,26 @@
+CloudSoft Solutions Sp. z o.o.
+ul. Chmurna 8, 30-001 Kraków | NIP 6762067890
+
+
+Invoice 716/2026/S                dated 02.10.2026              ref. PO-14004
+
+Bill to: Nordwind Trading Sp. z o.o., ul. Fikcyjna 12, 61-001 Poznań, Poland, NIP 7792318845
+
+
+Item                                                                    Qty        Price    Net
+
+Accounting software licence, monthly                                    1          390,00   390,00
+Cloud server hosting, October 2026                                      1          703,08   703,08
+
+
+
+                                                                   Subtotal: 1 093,08 PLN
+                                                                   VAT 23%: 251,41 PLN
+                                                                   TOTAL: 1 344,49 PLN
+
+Payment due: 16.10.2026 (bank transfer)
+Bank account: PL12 1020 5207 0000 7611 7819 2621
+
+
+This is a fictional invoice created for a research benchmark.
+

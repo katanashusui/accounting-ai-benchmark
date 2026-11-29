@@ -1,0 +1,25 @@
+{
+  "model": "llama3.2:3b",
+  "backend": "ollama",
+  "recorded": "2026-11-20T07:46:32",
+  "machine": "arm64",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.2",
+  "cpu": "Apple M2",
+  "ram_bytes": 8589934592,
+  "ollama_version": "0.40.16",
+  "model_memory_bytes": 3530167418,
+  "model_memory_on_gpu_bytes": 3530167418,
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "3.2B",
+    "quantization_level": "Q4_K_M"
+  },
+  "parameter_size": "3.2B",
+  "quantization": "Q4_K_M"
+}

@@ -1,0 +1,100 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 3,
+  "task": "categorise",
+  "item": "batch_3",
+  "timestamp": "2026-11-26T13:20:00",
+  "parse_ok": true,
+  "parsed": {
+    "assignments": [
+      {
+        "entry_id": "LG-041",
+        "account": "503"
+      },
+      {
+        "entry_id": "LG-042",
+        "account": "511"
+      },
+      {
+        "entry_id": "LG-043",
+        "account": "505"
+      },
+      {
+        "entry_id": "LG-044",
+        "account": "502"
+      },
+      {
+        "entry_id": "LG-045",
+        "account": "011"
+      },
+      {
+        "entry_id": "LG-046",
+        "account": "512"
+      },
+      {
+        "entry_id": "LG-047",
+        "account": "506"
+      },
+      {
+        "entry_id": "LG-048",
+        "account": "502"
+      },
+      {
+        "entry_id": "LG-049",
+        "account": "501"
+      },
+      {
+        "entry_id": "LG-050",
+        "account": "512"
+      },
+      {
+        "entry_id": "LG-051",
+        "account": "509"
+      },
+      {
+        "entry_id": "LG-052",
+        "account": "011"
+      },
+      {
+        "entry_id": "LG-053",
+        "account": "506"
+      },
+      {
+        "entry_id": "LG-054",
+        "account": "505"
+      },
+      {
+        "entry_id": "LG-055",
+        "account": "504"
+      },
+      {
+        "entry_id": "LG-056",
+        "account": "502"
+      },
+      {
+        "entry_id": "LG-057",
+        "account": "502"
+      },
+      {
+        "entry_id": "LG-058",
+        "account": "509"
+      },
+      {
+        "entry_id": "LG-059",
+        "account": "511"
+      },
+      {
+        "entry_id": "LG-060",
+        "account": "510"
+      }
+    ]
+  },
+  "raw": "{\"assignments\":[{\"entry_id\":\"LG-041\",\"account\":\"503\"},{\"entry_id\":\"LG-042\",\"account\":\"511\"},{\"entry_id\":\"LG-043\",\"account\":\"505\"},{\"entry_id\":\"LG-044\",\"account\":\"502\"},{\"entry_id\":\"LG-045\",\"account\":\"011\"},{\"entry_id\":\"LG-046\",\"account\":\"512\"},{\"entry_id\":\"LG-047\",\"account\":\"506\"},{\"entry_id\":\"LG-048\",\"account\":\"502\"},{\"entry_id\":\"LG-049\",\"account\":\"501\"},{\"entry_id\":\"LG-050\",\"account\":\"512\"},{\"entry_id\":\"LG-051\",\"account\":\"509\"},{\"entry_id\":\"LG-052\",\"account\":\"011\"},{\"entry_id\":\"LG-053\",\"account\":\"506\"},{\"entry_id\":\"LG-054\",\"account\":\"505\"},{\"entry_id\":\"LG-055\",\"account\":\"504\"},{\"entry_id\":\"LG-056\",\"account\":\"502\"},{\"entry_id\":\"LG-057\",\"account\":\"502\"},{\"entry_id\":\"LG-058\",\"account\":\"509\"},{\"entry_id\":\"LG-059\",\"account\":\"511\"},{\"entry_id\":\"LG-060\",\"account\":\"510\"}]}",
+  "metrics": {
+    "wall_time_s": 3.131,
+    "prompt_tokens": 984,
+    "output_tokens": 1188,
+    "total_tokens": 2172
+  }
+}

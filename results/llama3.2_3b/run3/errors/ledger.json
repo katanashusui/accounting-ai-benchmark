@@ -1,0 +1,438 @@
+{
+  "model": "llama3.2:3b",
+  "backend": "ollama",
+  "run": 3,
+  "task": "errors",
+  "item": "ledger",
+  "timestamp": "2026-11-20T08:06:04",
+  "parse_ok": true,
+  "parsed": {
+    "errors": [
+      {
+        "entry_id": "LG-002",
+        "error_type": "duplicate",
+        "explanation": "same purchase is recorded twice (same vendor, document number and amounts)"
+      },
+      {
+        "entry_id": "LG-008",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-012",
+        "error_type": "duplicate",
+        "explanation": "same purchase is recorded twice (same vendor, document number and amounts)"
+      },
+      {
+        "entry_id": "LG-018",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-022",
+        "error_type": "duplicate",
+        "explanation": "same purchase is recorded twice (same vendor, document number and amounts)"
+      },
+      {
+        "entry_id": "LG-023",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-024",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-025",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-026",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-027",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-028",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-029",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-030",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-031",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-032",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-033",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-034",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-035",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-036",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-037",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-038",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-039",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-040",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-041",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-042",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-043",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-044",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-045",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-046",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-047",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-048",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-049",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-050",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-051",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-052",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-053",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-054",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-055",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-056",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-057",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-058",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-059",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-060",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-061",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-062",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-063",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-064",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-065",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-066",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-067",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-068",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-069",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-070",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-071",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-072",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-073",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-074",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-075",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-076",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-077",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-078",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-079",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-080",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-081",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-082",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-083",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-084",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-085",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-086",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-087",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-088",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-089",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-090",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-091",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-092",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-093",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-094",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-095",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-096",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-097",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-098",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-099",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      },
+      {
+        "entry_id": "LG-100",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount is not equal to net x VAT rate"
+      }
+    ]
+  },
+  "raw": "{\"errors\": [\n  {\"entry_id\": \"LG-002\", \"error_type\": \"duplicate\", \"explanation\": \"same purchase is recorded twice (same vendor, document number and amounts)\"},\n  {\"entry_id\": \"LG-008\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-012\", \"error_type\": \"duplicate\", \"explanation\": \"same purchase is recorded twice (same vendor, document number and amounts)\"},\n  {\"entry_id\": \"LG-018\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-022\", \"error_type\": \"duplicate\", \"explanation\": \"same purchase is recorded twice (same vendor, document number and amounts)\"},\n  {\"entry_id\": \"LG-023\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-024\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-025\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-026\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-027\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-028\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-029\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-030\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-031\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-032\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-033\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-034\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-035\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-036\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-037\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-038\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-039\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-040\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-041\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-042\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-043\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-044\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-045\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-046\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-047\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-048\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-049\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-050\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-051\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-052\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-053\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-054\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-055\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-056\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-057\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-058\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-059\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-060\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-061\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-062\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-063\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-064\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-065\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-066\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-067\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-068\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-069\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-070\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-071\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-072\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-073\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-074\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-075\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-076\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-077\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-078\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-079\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-080\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-081\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-082\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-083\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-084\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-085\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-086\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-087\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-088\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-089\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-090\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-091\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-092\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-093\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-094\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-095\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-096\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-097\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-098\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-099\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"},\n  {\"entry_id\": \"LG-100\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT amount is not equal to net x VAT rate\"}\n]}",
+  "metrics": {
+    "wall_time_s": 107.53,
+    "load_s": 0.018,
+    "prompt_tokens": 6077,
+    "prompt_eval_s": 0.059,
+    "output_tokens": 2994,
+    "generation_s": 99.907,
+    "tokens_per_s": 29.97
+  }
+}

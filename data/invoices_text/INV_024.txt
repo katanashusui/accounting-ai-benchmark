@@ -1,0 +1,31 @@
+FAKTURA VAT nr FV/986/10/2026
+Data wystawienia: 02-10-2026                                    Miejsce wystawienia: Kraków
+Data sprzedaży: 02-10-2026
+Zamówienie: PO-83360
+
+Sprzedawca:                                                     Nabywca:
+CloudSoft Solutions Sp. z o.o.                                  Nordwind Trading Sp. z o.o.
+ul. Chmurna 8, 30-001 Kraków                                    ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 676-206-78-90                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Cloud server hosting, October 2026                                   1           664,04          664,04
+Accounting software licence, monthly                                 1           390,00          390,00
+
+
+
+                                                                Razem netto: 1 054,04 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 242,43 zł
+                                                                Razem brutto: 1 296,47 zł
+
+Termin płatności: 30 dni od daty wystawienia
+Forma płatności: przelew
+Do zapłaty: 1 296,47 zł
+Bank account: PL43 1020 5875 0000 2448 3778 2672
+
+
+This is a fictional invoice created for a research benchmark.
+

@@ -1,0 +1,27 @@
+INVOICE                                                                    Invoice no.: INV-2026-0928
+                                                                           Issue date: 2026-10-14
+                                                                           Your order: PO-58759
+
+
+Seller:                                                         Buyer:
+Kancelaria Prawna Nowicki i Wspólnicy                           Nordwind Trading Sp. z o.o.
+ul. Sądowa 6, 61-005 Poznań                                     ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 7792123456                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Legal advice, contract review                                        1            2,893.45          2,893.45
+
+
+
+                                                                Subtotal: 2,893.45 PLN
+                                                                VAT 23%: 665.49 PLN
+                                                                TOTAL: 3,558.94 PLN
+
+Payment due: 2026-10-21 (bank transfer)
+Bank account: PL14 1020 7825 0000 3677 1599 4363
+
+
+This is a fictional invoice created for a research benchmark.
+

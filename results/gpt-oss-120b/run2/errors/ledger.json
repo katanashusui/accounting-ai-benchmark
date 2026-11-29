@@ -1,0 +1,61 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 2,
+  "task": "errors",
+  "item": "ledger",
+  "timestamp": "2026-11-26T13:05:55",
+  "parse_ok": true,
+  "parsed": {
+    "errors": [
+      {
+        "entry_id": "LG-038",
+        "error_type": "wrong_account",
+        "explanation": "Equipment net value 19683.21 PLN should be posted to account 011 (>=10,000 PLN) but is in 512"
+      },
+      {
+        "entry_id": "LG-049",
+        "error_type": "duplicate",
+        "explanation": "Same purchase as LG-036 (same vendor, document number INV/2931/2026 and amounts); later entry flagged"
+      },
+      {
+        "entry_id": "LG-058",
+        "error_type": "duplicate",
+        "explanation": "Same purchase as LG-051 (same vendor, document number F/7215/2026 and amounts); later entry flagged"
+      },
+      {
+        "entry_id": "LG-066",
+        "error_type": "wrong_vat_rate",
+        "explanation": "Book purchase should have VAT rate 5%, but entry uses 23%"
+      },
+      {
+        "entry_id": "LG-077",
+        "error_type": "duplicate",
+        "explanation": "Same purchase as LG-072 (same vendor, document number INV/1342/2026 and amounts); later entry flagged"
+      },
+      {
+        "entry_id": "LG-079",
+        "error_type": "wrong_vat_rate",
+        "explanation": "Train ticket should have VAT rate 8%, but entry uses 23%"
+      },
+      {
+        "entry_id": "LG-082",
+        "error_type": "vat_calculation",
+        "explanation": "VAT amount -9.26 does not equal net 754.89 × 8% (should be ~60.39)"
+      },
+      {
+        "entry_id": "LG-100",
+        "error_type": "date_outside_period",
+        "explanation": "Posting date 2026-11-03 is outside the October 2026 period"
+      }
+    ]
+  },
+  "raw": "{\n  \"errors\": [\n    {\n      \"entry_id\": \"LG-038\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Equipment net value 19683.21 PLN should be posted to account 011 (>=10,000 PLN) but is in 512\"\n    },\n    {\n      \"entry_id\": \"LG-049\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Same purchase as LG-036 (same vendor, document number INV/2931/2026 and amounts); later entry flagged\"\n    },\n    {\n      \"entry_id\": \"LG-058\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Same purchase as LG-051 (same vendor, document number F/7215/2026 and amounts); later entry flagged\"\n    },\n    {\n      \"entry_id\": \"LG-066\",\n      \"error_type\": \"wrong_vat_rate\",\n      \"explanation\": \"Book purchase should have VAT rate 5%, but entry uses 23%\"\n    },\n    {\n      \"entry_id\": \"LG-077\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Same purchase as LG-072 (same vendor, document number INV/1342/2026 and amounts); later entry flagged\"\n    },\n    {\n      \"entry_id\": \"LG-079\",\n      \"error_type\": \"wrong_vat_rate\",\n      \"explanation\": \"Train ticket should have VAT rate 8%, but entry uses 23%\"\n    },\n    {\n      \"entry_id\": \"LG-082\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT amount -9.26 does not equal net 754.89 × 8% (should be ~60.39)\"\n    },\n    {\n      \"entry_id\": \"LG-100\",\n      \"error_type\": \"date_outside_period\",\n      \"explanation\": \"Posting date 2026-11-03 is outside the October 2026 period\"\n    }\n  ]\n}",
+  "metrics": {
+    "wall_time_s": 6.278,
+    "prompt_tokens": 6074,
+    "output_tokens": 2679,
+    "total_tokens": 8753,
+    "reasoning_effort": "low"
+  }
+}

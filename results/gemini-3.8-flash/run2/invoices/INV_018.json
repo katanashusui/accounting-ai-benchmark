@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 2,
+  "task": "invoices",
+  "item": "INV_018",
+  "timestamp": "2026-11-25T22:06:24",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0551",
+    "issue_date": "2026-10-07",
+    "due_date": "2026-10-21",
+    "seller_name": "Wydawnictwo Ekonomiczne Sp. z o.o.",
+    "seller_tax_id": "5262156789",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 722.22,
+    "vat_rate": 5,
+    "vat_amount": 36.11,
+    "gross_total": 758.33
+  },
+  "raw": "{\n  \"invoice_number\": \"INV-2026-0551\",\n  \"issue_date\": \"2026-10-07\",\n  \"due_date\": \"2026-10-21\",\n  \"seller_name\": \"Wydawnictwo Ekonomiczne Sp. z o.o.\",\n  \"seller_tax_id\": \"5262156789\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"7792318845\",\n  \"currency\": \"PLN\",\n  \"net_total\": 722.22,\n  \"vat_rate\": 5,\n  \"vat_amount\": 36.11,\n  \"gross_total\": 758.33\n}",
+  "metrics": {
+    "wall_time_s": 6.284,
+    "prompt_tokens": 654,
+    "output_tokens": 204,
+    "total_tokens": 1307
+  }
+}

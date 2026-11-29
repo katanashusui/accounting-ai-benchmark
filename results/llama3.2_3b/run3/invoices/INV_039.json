@@ -1,0 +1,33 @@
+{
+  "model": "llama3.2:3b",
+  "backend": "ollama",
+  "run": 3,
+  "task": "invoices",
+  "item": "INV_039",
+  "timestamp": "2026-11-20T08:02:11",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0388",
+    "issue_date": "2026-10-08",
+    "due_date": "2026-11-07",
+    "seller_name": "TechStore Sp. z o.o.",
+    "seller_tax_id": "7792178901",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 9103.42,
+    "vat_rate": 23,
+    "vat_amount": 2093.79,
+    "gross_total": 11197.21
+  },
+  "raw": "{\"invoice_number\": \"INV-2026-0388\", \"issue_date\": \"2026-10-08\", \"due_date\": \"2026-11-07\", \"seller_name\": \"TechStore Sp. z o.o.\", \"seller_tax_id\": \"7792178901\", \"buyer_name\": \"Nordwind Trading Sp. z o.o.\", \"buyer_tax_id\": \"7792318845\", \"currency\": \"PLN\", \"net_total\": 9103.42, \"vat_rate\": 23, \"vat_amount\": 2093.79, \"gross_total\": 11197.21}",
+  "metrics": {
+    "wall_time_s": 4.732,
+    "load_s": 0.001,
+    "prompt_tokens": 567,
+    "prompt_eval_s": 0.729,
+    "output_tokens": 132,
+    "generation_s": 3.448,
+    "tokens_per_s": 38.28
+  }
+}

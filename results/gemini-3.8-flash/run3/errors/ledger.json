@@ -1,0 +1,90 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 3,
+  "task": "errors",
+  "item": "ledger",
+  "timestamp": "2026-11-25T22:19:58",
+  "parse_ok": true,
+  "parsed": {
+    "errors": [
+      {
+        "entry_id": "LG-010",
+        "error_type": "wrong_account",
+        "explanation": "Hotel accommodation should be posted to account 506 (Travel and accommodation), not 507 (Meals and entertainment)."
+      },
+      {
+        "entry_id": "LG-012",
+        "error_type": "vat_calculation",
+        "explanation": "VAT should be 2,790.14 PLN (12,131.06 x 23%), but is recorded as 2,768.05 PLN."
+      },
+      {
+        "entry_id": "LG-030",
+        "error_type": "vat_calculation",
+        "explanation": "VAT should be 240.63 PLN (1,046.23 x 23%), but is recorded as 207.84 PLN."
+      },
+      {
+        "entry_id": "LG-038",
+        "error_type": "wrong_account",
+        "explanation": "Equipment with net value of 10,000.00 PLN or more (19,683.21 PLN) must be posted to account 011 (Fixed assets), not 512."
+      },
+      {
+        "entry_id": "LG-049",
+        "error_type": "duplicate",
+        "explanation": "Duplicate of entry LG-036 (same vendor, document number INV/2931/2026, and amounts)."
+      },
+      {
+        "entry_id": "LG-058",
+        "error_type": "duplicate",
+        "explanation": "Duplicate of entry LG-051 (same vendor, document number F/7215/2026, and amounts)."
+      },
+      {
+        "entry_id": "LG-066",
+        "error_type": "wrong_vat_rate",
+        "explanation": "Books are subject to 5% VAT rate, but 23% was applied."
+      },
+      {
+        "entry_id": "LG-068",
+        "error_type": "wrong_account",
+        "explanation": "Hosting services should be posted to account 505 (Software and IT services), not 504 (Telecom and internet)."
+      },
+      {
+        "entry_id": "LG-077",
+        "error_type": "duplicate",
+        "explanation": "Duplicate of entry LG-072 (same vendor, document number INV/1342/2026, and amounts)."
+      },
+      {
+        "entry_id": "LG-078",
+        "error_type": "gross_mismatch",
+        "explanation": "Gross amount should be 864.37 PLN (702.74 net + 161.63 VAT), but is recorded as 819.37 PLN."
+      },
+      {
+        "entry_id": "LG-079",
+        "error_type": "wrong_vat_rate",
+        "explanation": "Passenger transport (train tickets) is subject to 8% VAT rate, but 23% was applied."
+      },
+      {
+        "entry_id": "LG-082",
+        "error_type": "vat_calculation",
+        "explanation": "VAT should be 60.39 PLN (754.89 x 8%), but is recorded as -9.26 PLN."
+      },
+      {
+        "entry_id": "LG-093",
+        "error_type": "gross_mismatch",
+        "explanation": "Gross amount should be 2,113.93 PLN (1,718.64 net + 395.29 VAT), but is recorded as 2,203.93 PLN."
+      },
+      {
+        "entry_id": "LG-100",
+        "error_type": "date_outside_period",
+        "explanation": "Posting date 2026-11-03 is outside the audit period of October 2026."
+      }
+    ]
+  },
+  "raw": "{\n  \"errors\": [\n    {\n      \"entry_id\": \"LG-010\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Hotel accommodation should be posted to account 506 (Travel and accommodation), not 507 (Meals and entertainment).\"\n    },\n    {\n      \"entry_id\": \"LG-012\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT should be 2,790.14 PLN (12,131.06 x 23%), but is recorded as 2,768.05 PLN.\"\n    },\n    {\n      \"entry_id\": \"LG-030\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT should be 240.63 PLN (1,046.23 x 23%), but is recorded as 207.84 PLN.\"\n    },\n    {\n      \"entry_id\": \"LG-038\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Equipment with net value of 10,000.00 PLN or more (19,683.21 PLN) must be posted to account 011 (Fixed assets), not 512.\"\n    },\n    {\n      \"entry_id\": \"LG-049\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Duplicate of entry LG-036 (same vendor, document number INV/2931/2026, and amounts).\"\n    },\n    {\n      \"entry_id\": \"LG-058\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Duplicate of entry LG-051 (same vendor, document number F/7215/2026, and amounts).\"\n    },\n    {\n      \"entry_id\": \"LG-066\",\n      \"error_type\": \"wrong_vat_rate\",\n      \"explanation\": \"Books are subject to 5% VAT rate, but 23% was applied.\"\n    },\n    {\n      \"entry_id\": \"LG-068\",\n      \"error_type\": \"wrong_account\",\n      \"explanation\": \"Hosting services should be posted to account 505 (Software and IT services), not 504 (Telecom and internet).\"\n    },\n    {\n      \"entry_id\": \"LG-077\",\n      \"error_type\": \"duplicate\",\n      \"explanation\": \"Duplicate of entry LG-072 (same vendor, document number INV/1342/2026, and amounts).\"\n    },\n    {\n      \"entry_id\": \"LG-078\",\n      \"error_type\": \"gross_mismatch\",\n      \"explanation\": \"Gross amount should be 864.37 PLN (702.74 net + 161.63 VAT), but is recorded as 819.37 PLN.\"\n    },\n    {\n      \"entry_id\": \"LG-079\",\n      \"error_type\": \"wrong_vat_rate\",\n      \"explanation\": \"Passenger transport (train tickets) is subject to 8% VAT rate, but 23% was applied.\"\n    },\n    {\n      \"entry_id\": \"LG-082\",\n      \"error_type\": \"vat_calculation\",\n      \"explanation\": \"VAT should be 60.39 PLN (754.89 x 8%), but is recorded as -9.26 PLN.\"\n    },\n    {\n      \"entry_id\": \"LG-093\",\n      \"error_type\": \"gross_mismatch\",\n      \"explanation\": \"Gross amount should be 2,113.93 PLN (1,718.64 net + 395.29 VAT), but is recorded as 2,203.93 PLN.\"\n    },\n    {\n      \"entry_id\": \"LG-100\",\n      \"error_type\": \"date_outside_period\",\n      \"explanation\": \"Posting date 2026-11-03 is outside the audit period of October 2026.\"\n    }\n  ]\n}",
+  "metrics": {
+    "wall_time_s": 72.062,
+    "prompt_tokens": 8338,
+    "output_tokens": 1007,
+    "total_tokens": 20752
+  }
+}

@@ -1,0 +1,31 @@
+FAKTURA VAT nr FV/155/10/2026
+Data wystawienia: 01-10-2026                                    Miejsce wystawienia: Warszawa
+Data sprzedaży: 01-10-2026
+Zamówienie: PO-68012
+
+Sprzedawca:                                                     Nabywca:
+AdVista Media Sp. z o.o.                                        Nordwind Trading Sp. z o.o.
+ul. Reklamowa 30, 00-003 Warszawa                               ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 521-314-56-78                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Printing of 2,000 flyers                                             1           680,33          680,33
+Online advertising campaign, October 2026                            1           3 697,29        3 697,29
+
+
+
+                                                                Razem netto: 4 377,62 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 1 006,85 zł
+                                                                Razem brutto: 5 384,47 zł
+
+Termin płatności: 15-10-2026
+Forma płatności: przelew
+Do zapłaty: 5 384,47 zł
+Bank account: PL95 1020 8668 0000 1950 8162 9090
+
+
+This is a fictional invoice created for a research benchmark.
+

@@ -1,0 +1,30 @@
+FAKTURA VAT nr FV/285/10/2026
+Data wystawienia: 09-10-2026                                    Miejsce wystawienia: Lipno
+Data sprzedaży: 09-10-2026
+Zamówienie: PO-38687
+
+Sprzedawca:                                                     Nabywca:
+Wodociągi Miejskie Lipno Sp. z o.o.                             Nordwind Trading Sp. z o.o.
+ul. Wodna 1, 87-600 Lipno                                       ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 892-003-45-67                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Water and sewage, October 2026                                       1           222,86          222,86
+
+
+
+                                                                Razem netto: 222,86 zł
+                                                                Stawka VAT: 8%
+                                                                Kwota VAT: 17,83 zł
+                                                                Razem brutto: 240,69 zł
+
+Termin płatności: 16-10-2026
+Forma płatności: przelew
+Do zapłaty: 240,69 zł
+Bank account: PL42 1020 1904 0000 3267 6425 5243
+
+
+This is a fictional invoice created for a research benchmark.
+

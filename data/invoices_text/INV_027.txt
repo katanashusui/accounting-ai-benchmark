@@ -1,0 +1,27 @@
+INVOICE                                                                    Invoice no.: INV-2026-0837
+                                                                           Issue date: 2026-10-24
+                                                                           Your order: PO-48897
+
+
+Seller:                                                         Buyer:
+AutoSerwis Kowal                                                Nordwind Trading Sp. z o.o.
+ul. Warsztatowa 5, 61-004 Poznań                                ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 7822112345                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Winter tyres, set of 4, with fitting                                 1            1,859.87          1,859.87
+
+
+
+                                                                Subtotal: 1,859.87 PLN
+                                                                VAT 23%: 427.77 PLN
+                                                                TOTAL: 2,287.64 PLN
+
+Payment due: 2026-10-31 (bank transfer)
+Bank account: PL28 1020 6128 0000 3209 9817 7214
+
+
+This is a fictional invoice created for a research benchmark.
+

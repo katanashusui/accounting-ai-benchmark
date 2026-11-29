@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_022",
+  "timestamp": "2026-11-25T21:59:21",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0167",
+    "issue_date": "2026-10-04",
+    "due_date": "2026-10-18",
+    "seller_name": "AutoSerwis Kowal",
+    "seller_tax_id": "7822112345",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 3073.73,
+    "vat_rate": 23,
+    "vat_amount": 706.96,
+    "gross_total": 3780.69
+  },
+  "raw": "{\n  \"invoice_number\": \"INV-2026-0167\",\n  \"issue_date\": \"2026-10-04\",\n  \"due_date\": \"2026-10-18\",\n  \"seller_name\": \"AutoSerwis Kowal\",\n  \"seller_tax_id\": \"7822112345\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"7792318845\",\n  \"currency\": \"PLN\",\n  \"net_total\": 3073.73,\n  \"vat_rate\": 23,\n  \"vat_amount\": 706.96,\n  \"gross_total\": 3780.69\n}",
+  "metrics": {
+    "wall_time_s": 7.21,
+    "prompt_tokens": 651,
+    "output_tokens": 201,
+    "total_tokens": 1502
+  }
+}

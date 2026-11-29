@@ -1,0 +1,27 @@
+INVOICE                                                                    Invoice no.: INV-2026-0655
+                                                                           Issue date: 2026-10-28
+                                                                           Your order: PO-46496
+
+
+Seller:                                                         Buyer:
+SkillUp Academy Sp. z o.o.                                      Nordwind Trading Sp. z o.o.
+ul. Szkoleniowa 2, 61-006 Poznań                                ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 7812167890                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Training course: Excel for accountants, 2 days                       1            1,622.16          1,622.16
+
+
+
+                                                                Subtotal: 1,622.16 PLN
+                                                                VAT 23%: 373.10 PLN
+                                                                TOTAL: 1,995.26 PLN
+
+Payment due: 2026-11-04 (bank transfer)
+Bank account: PL14 1020 4864 0000 6279 7421 4249
+
+
+This is a fictional invoice created for a research benchmark.
+

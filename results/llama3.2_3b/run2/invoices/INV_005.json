@@ -1,0 +1,33 @@
+{
+  "model": "llama3.2:3b",
+  "backend": "ollama",
+  "run": 2,
+  "task": "invoices",
+  "item": "INV_005",
+  "timestamp": "2026-11-20T07:53:19",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "716/2026/S",
+    "issue_date": "2026-10-17",
+    "due_date": "2026-10-24",
+    "seller_name": "AdVista Media Sp. z o.o.",
+    "seller_tax_id": "5213145678",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 3927.54,
+    "vat_rate": 23,
+    "vat_amount": 912.38,
+    "gross_total": 4879.26
+  },
+  "raw": "{\"invoice_number\": \"716/2026/S\", \"issue_date\": \"2026-10-17\", \"due_date\": \"2026-10-24\", \"seller_name\": \"AdVista Media Sp. z o.o.\", \"seller_tax_id\": \"5213145678\", \"buyer_name\": \"Nordwind Trading Sp. z o.o.\", \"buyer_tax_id\": \"7792318845\", \"currency\": \"PLN\", \"net_total\": 3927.54, \"vat_rate\": 23, \"vat_amount\": 912.38, \"gross_total\": 4879.26}",
+  "metrics": {
+    "wall_time_s": 3.761,
+    "load_s": 0.001,
+    "prompt_tokens": 523,
+    "prompt_eval_s": 0.031,
+    "output_tokens": 131,
+    "generation_s": 3.206,
+    "tokens_per_s": 40.86
+  }
+}

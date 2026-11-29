@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 2,
+  "task": "invoices",
+  "item": "INV_006",
+  "timestamp": "2026-11-25T22:04:44",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0655",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-04",
+    "seller_name": "SkillUp Academy Sp. z o.o.",
+    "seller_tax_id": "7812167890",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 1622.16,
+    "vat_rate": 23,
+    "vat_amount": 373.1,
+    "gross_total": 1995.26
+  },
+  "raw": "{\n  \"invoice_number\": \"INV-2026-0655\",\n  \"issue_date\": \"2026-10-28\",\n  \"due_date\": \"2026-11-04\",\n  \"seller_name\": \"SkillUp Academy Sp. z o.o.\",\n  \"seller_tax_id\": \"7812167890\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"7792318845\",\n  \"currency\": \"PLN\",\n  \"net_total\": 1622.16,\n  \"vat_rate\": 23,\n  \"vat_amount\": 373.10,\n  \"gross_total\": 1995.26\n}",
+  "metrics": {
+    "wall_time_s": 7.025,
+    "prompt_tokens": 632,
+    "output_tokens": 205,
+    "total_tokens": 1454
+  }
+}

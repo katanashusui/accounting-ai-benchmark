@@ -1,0 +1,76 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 1,
+  "task": "errors",
+  "item": "ledger",
+  "timestamp": "2026-11-25T21:15:33",
+  "parse_ok": true,
+  "parsed": {
+    "errors": [
+      {
+        "entry_id": "LG-012",
+        "error_type": "vat_calculation",
+        "explanation": "VAT does not match 23% of net"
+      },
+      {
+        "entry_id": "LG-022",
+        "error_type": "vat_calculation",
+        "explanation": "VAT does not match 23% of net"
+      },
+      {
+        "entry_id": "LG-029",
+        "error_type": "vat_calculation",
+        "explanation": "VAT does not match 23% of net"
+      },
+      {
+        "entry_id": "LG-030",
+        "error_type": "vat_calculation",
+        "explanation": "VAT does not match 23% of net"
+      },
+      {
+        "entry_id": "LG-038",
+        "error_type": "wrong_account",
+        "explanation": "Equipment net > 10,000 PLN should be account 011, not 512"
+      },
+      {
+        "entry_id": "LG-058",
+        "error_type": "duplicate",
+        "explanation": "Same vendor, document number and amounts as earlier entry LG-051"
+      },
+      {
+        "entry_id": "LG-077",
+        "error_type": "duplicate",
+        "explanation": "Same vendor, document number and amounts as earlier entry LG-072"
+      },
+      {
+        "entry_id": "LG-049",
+        "error_type": "duplicate",
+        "explanation": "Same vendor, document number and amounts as earlier entry LG-036"
+      },
+      {
+        "entry_id": "LG-066",
+        "error_type": "wrong_vat_rate",
+        "explanation": "Book purchase should use 5% VAT, not 23%"
+      },
+      {
+        "entry_id": "LG-082",
+        "error_type": "vat_calculation",
+        "explanation": "VAT is negative and does not match 8% of net"
+      },
+      {
+        "entry_id": "LG-100",
+        "error_type": "date_outside_period",
+        "explanation": "Posting date 2026-11-03 is outside October 2026"
+      }
+    ]
+  },
+  "raw": "{\n  \"errors\": [\n    {\"entry_id\": \"LG-012\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT does not match 23% of net\"},\n    {\"entry_id\": \"LG-022\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT does not match 23% of net\"},\n    {\"entry_id\": \"LG-029\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT does not match 23% of net\"},\n    {\"entry_id\": \"LG-030\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT does not match 23% of net\"},\n    {\"entry_id\": \"LG-038\", \"error_type\": \"wrong_account\", \"explanation\": \"Equipment net > 10,000 PLN should be account 011, not 512\"},\n    {\"entry_id\": \"LG-058\", \"error_type\": \"duplicate\", \"explanation\": \"Same vendor, document number and amounts as earlier entry LG-051\"},\n    {\"entry_id\": \"LG-077\", \"error_type\": \"duplicate\", \"explanation\": \"Same vendor, document number and amounts as earlier entry LG-072\"},\n    {\"entry_id\": \"LG-049\", \"error_type\": \"duplicate\", \"explanation\": \"Same vendor, document number and amounts as earlier entry LG-036\"},\n    {\"entry_id\": \"LG-066\", \"error_type\": \"wrong_vat_rate\", \"explanation\": \"Book purchase should use 5% VAT, not 23%\"},\n    {\"entry_id\": \"LG-082\", \"error_type\": \"vat_calculation\", \"explanation\": \"VAT is negative and does not match 8% of net\"},\n    {\"entry_id\": \"LG-100\", \"error_type\": \"date_outside_period\", \"explanation\": \"Posting date 2026-11-03 is outside October 2026\"}\n  ]\n}",
+  "metrics": {
+    "wall_time_s": 6.946,
+    "prompt_tokens": 6074,
+    "output_tokens": 2647,
+    "total_tokens": 8721,
+    "reasoning_effort": "low"
+  }
+}

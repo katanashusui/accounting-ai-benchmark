@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 3,
+  "task": "invoices",
+  "item": "INV_008",
+  "timestamp": "2026-11-26T13:07:04",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "534/2026/S",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-11",
+    "seller_name": "Audit Expert Sp. z o.o.",
+    "seller_tax_id": "5272134567",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 2001.34,
+    "vat_rate": 23,
+    "vat_amount": 460.31,
+    "gross_total": 2461.65
+  },
+  "raw": "{\"invoice_number\":\"534/2026/S\",\"issue_date\":\"2026-10-21\",\"due_date\":\"2026-11-11\",\"seller_name\":\"Audit Expert Sp. z o.o.\",\"seller_tax_id\":\"5272134567\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"7792318845\",\"currency\":\"PLN\",\"net_total\":2001.34,\"vat_rate\":23,\"vat_amount\":460.31,\"gross_total\":2461.65}",
+  "metrics": {
+    "wall_time_s": 1.612,
+    "prompt_tokens": 562,
+    "output_tokens": 455,
+    "total_tokens": 1017
+  }
+}

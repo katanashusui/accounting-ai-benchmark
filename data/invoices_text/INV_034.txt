@@ -1,0 +1,31 @@
+FAKTURA VAT nr FV/218/10/2026
+Data wystawienia: 11-10-2026                                    Miejsce wystawienia: Poznań
+Data sprzedaży: 11-10-2026
+Zamówienie: PO-87018
+
+Sprzedawca:                                                     Nabywca:
+Restauracja Pod Lipami                                          Nordwind Trading Sp. z o.o.
+ul. Lipowa 9, 61-003 Poznań                                     ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 783-109-01-23                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Catering for client meeting                                          1           1 250,94        1 250,94
+Business lunch, 4 persons                                            1           413,48          413,48
+
+
+
+                                                                Razem netto: 1 664,42 zł
+                                                                Stawka VAT: 8%
+                                                                Kwota VAT: 133,15 zł
+                                                                Razem brutto: 1 797,57 zł
+
+Termin płatności: 21 dni od daty wystawienia
+Forma płatności: przelew
+Do zapłaty: 1 797,57 zł
+Bank account: PL96 1020 3099 0000 5933 5058 9792
+
+
+This is a fictional invoice created for a research benchmark.
+

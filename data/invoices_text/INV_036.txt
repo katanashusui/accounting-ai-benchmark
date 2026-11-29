@@ -1,0 +1,30 @@
+FAKTURA VAT nr FV/141/10/2026
+Data wystawienia: 25-10-2026                                    Miejsce wystawienia: Warszawa
+Data sprzedaży: 25-10-2026
+Zamówienie: PO-37666
+
+Sprzedawca:                                                     Nabywca:
+PolRail Express S.A.                                            Nordwind Trading Sp. z o.o.
+ul. Torowa 15, 03-001 Warszawa                                  ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 527-008-90-12                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Train ticket Poznań - Warszawa, return                               1           305,17          305,17
+
+
+
+                                                                Razem netto: 305,17 zł
+                                                                Stawka VAT: 8%
+                                                                Kwota VAT: 24,41 zł
+                                                                Razem brutto: 329,58 zł
+
+Termin płatności: 14 dni od daty wystawienia
+Forma płatności: przelew
+Do zapłaty: 329,58 zł
+Bank account: PL13 1020 9725 0000 7997 2381 8016
+
+
+This is a fictional invoice created for a research benchmark.
+

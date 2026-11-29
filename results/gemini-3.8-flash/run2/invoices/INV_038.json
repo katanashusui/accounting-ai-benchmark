@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 2,
+  "task": "invoices",
+  "item": "INV_038",
+  "timestamp": "2026-11-25T22:09:09",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "FV/667/10/2026",
+    "issue_date": "2026-10-12",
+    "due_date": "2026-10-26",
+    "seller_name": "Wodociągi Miejskie Lipno Sp. z o.o.",
+    "seller_tax_id": "892-003-45-67",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "779-231-88-45",
+    "currency": "PLN",
+    "net_total": 185.77,
+    "vat_rate": 8,
+    "vat_amount": 14.86,
+    "gross_total": 200.63
+  },
+  "raw": "{\n  \"invoice_number\": \"FV/667/10/2026\",\n  \"issue_date\": \"2026-10-12\",\n  \"due_date\": \"2026-10-26\",\n  \"seller_name\": \"Wodociągi Miejskie Lipno Sp. z o.o.\",\n  \"seller_tax_id\": \"892-003-45-67\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"779-231-88-45\",\n  \"currency\": \"PLN\",\n  \"net_total\": 185.77,\n  \"vat_rate\": 8,\n  \"vat_amount\": 14.86,\n  \"gross_total\": 200.63\n}",
+  "metrics": {
+    "wall_time_s": 3.817,
+    "prompt_tokens": 703,
+    "output_tokens": 216,
+    "total_tokens": 1276
+  }
+}

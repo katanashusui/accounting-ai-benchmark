@@ -1,0 +1,30 @@
+FAKTURA VAT nr FV/907/10/2026
+Data wystawienia: 19-10-2026                                    Miejsce wystawienia: Swarzędz
+Data sprzedaży: 19-10-2026
+Zamówienie: PO-37538
+
+Sprzedawca:                                                     Nabywca:
+PetroStar Stacja Paliw 214                                      Nordwind Trading Sp. z o.o.
+ul. Paliwowa 21, 62-001 Swarzędz                                ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 972-110-12-34                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Diesel fuel ON, litres                                               1           607,31          607,31
+
+
+
+                                                                Razem netto: 607,31 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 139,68 zł
+                                                                Razem brutto: 746,99 zł
+
+Termin płatności: 30 dni od daty wystawienia
+Forma płatności: przelew
+Do zapłaty: 746,99 zł
+Bank account: PL34 1020 7843 0000 1469 4733 4752
+
+
+This is a fictional invoice created for a research benchmark.
+

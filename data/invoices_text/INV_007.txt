@@ -1,0 +1,30 @@
+FAKTURA VAT nr FV/418/10/2026
+Data wystawienia: 27-10-2026                                    Miejsce wystawienia: Warszawa
+Data sprzedaży: 27-10-2026
+Zamówienie: PO-70724
+
+Sprzedawca:                                                     Nabywca:
+NetLink Telecom S.A.                                            Nordwind Trading Sp. z o.o.
+al. Sygnałowa 3, 02-001 Warszawa                                ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 525-005-67-89                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Fibre internet 1 Gb/s, October 2026                                  1           250,00          250,00
+
+
+
+                                                                Razem netto: 250,00 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 57,50 zł
+                                                                Razem brutto: 307,50 zł
+
+Termin płatności: 03-11-2026
+Forma płatności: przelew
+Do zapłaty: 307,50 zł
+Bank account: PL52 1020 1351 0000 7894 7203 5023
+
+
+This is a fictional invoice created for a research benchmark.
+

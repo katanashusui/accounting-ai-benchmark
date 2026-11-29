@@ -1,0 +1,33 @@
+{
+  "model": "llama3.2:3b",
+  "backend": "ollama",
+  "run": 2,
+  "task": "invoices",
+  "item": "INV_040",
+  "timestamp": "2026-11-20T07:55:39",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0930",
+    "issue_date": "2026-10-22",
+    "due_date": "2026-11-05",
+    "seller_name": "BiuroMax Sp. z o.o.",
+    "seller_tax_id": "5260011234",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 296.27,
+    "vat_rate": 23,
+    "vat_amount": 68.14,
+    "gross_total": 364.41
+  },
+  "raw": "{\"invoice_number\": \"INV-2026-0930\", \"issue_date\": \"2026-10-22\", \"due_date\": \"2026-11-05\", \"seller_name\": \"BiuroMax Sp. z o.o.\", \"seller_tax_id\": \"5260011234\", \"buyer_name\": \"Nordwind Trading Sp. z o.o.\", \"buyer_tax_id\": \"7792318845\", \"currency\": \"PLN\", \"net_total\": 296.27, \"vat_rate\": 23, \"vat_amount\": 68.14, \"gross_total\": 364.41}",
+  "metrics": {
+    "wall_time_s": 3.916,
+    "load_s": 0.001,
+    "prompt_tokens": 548,
+    "prompt_eval_s": 0.707,
+    "output_tokens": 130,
+    "generation_s": 3.186,
+    "tokens_per_s": 40.8
+  }
+}

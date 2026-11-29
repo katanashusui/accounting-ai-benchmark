@@ -1,0 +1,26 @@
+AutoSerwis Kowal
+ul. Warsztatowa 5, 61-004 Poznań | NIP 7822112345
+
+
+Invoice 907/2026/S                dated 30.10.2026              ref. PO-16092
+
+Bill to: Nordwind Trading Sp. z o.o., ul. Fikcyjna 12, 61-001 Poznań, Poland, NIP 7792318845
+
+
+Item                                                                    Qty        Price      Net
+
+Winter tyres, set of 4, with fitting                                    1          2 333,50   2 333,50
+Car service, oil change and inspection                                  1          940,51     940,51
+
+
+
+                                                                   Subtotal: 3 274,01 PLN
+                                                                   VAT 23%: 753,02 PLN
+                                                                   TOTAL: 4 027,03 PLN
+
+Payment due: 13.11.2026 (bank transfer)
+Bank account: PL58 1020 8378 0000 6160 1411 9303
+
+
+This is a fictional invoice created for a research benchmark.
+

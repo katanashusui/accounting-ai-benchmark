@@ -1,0 +1,27 @@
+INVOICE                                                                    Invoice no.: INV-2026-0130
+                                                                           Issue date: 2026-10-27
+                                                                           Your order: PO-45635
+
+
+Seller:                                                         Buyer:
+NetLink Telecom S.A.                                            Nordwind Trading Sp. z o.o.
+al. Sygnałowa 3, 02-001 Warszawa                                ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 5250056789                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Fibre internet 1 Gb/s, October 2026                                  1            250.00            250.00
+
+
+
+                                                                Subtotal: 250.00 PLN
+                                                                VAT 23%: 57.50 PLN
+                                                                TOTAL: 307.50 PLN
+
+Payment due: 2026-11-10 (bank transfer)
+Bank account: PL16 1020 3237 0000 4510 9620 8371
+
+
+This is a fictional invoice created for a research benchmark.
+

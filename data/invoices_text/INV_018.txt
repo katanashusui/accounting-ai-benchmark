@@ -1,0 +1,28 @@
+INVOICE                                                                    Invoice no.: INV-2026-0551
+                                                                           Issue date: 2026-10-07
+                                                                           Your order: PO-10492
+
+
+Seller:                                                         Buyer:
+Wydawnictwo Ekonomiczne Sp. z o.o.                              Nordwind Trading Sp. z o.o.
+ul. Książkowa 14, 00-004 Warszawa                               ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 5262156789                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Book: International Financial Reporting Standards 2026 3                          192.22            576.66
+Book: VAT in Practice, 2026 edition                    1                          145.56            145.56
+
+
+
+                                                                Subtotal: 722.22 PLN
+                                                                VAT 5%: 36.11 PLN
+                                                                TOTAL: 758.33 PLN
+
+Payment due: 2026-10-21 (bank transfer)
+Bank account: PL31 1020 8341 0000 9264 6613 7985
+
+
+This is a fictional invoice created for a research benchmark.
+

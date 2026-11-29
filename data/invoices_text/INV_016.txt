@@ -1,0 +1,32 @@
+FAKTURA VAT nr FV/348/10/2026
+Data wystawienia: 17-10-2026                                    Miejsce wystawienia: Warszawa
+Data sprzedaży: 17-10-2026
+Zamówienie: PO-46201
+
+Sprzedawca:                                                     Nabywca:
+BiuroMax Sp. z o.o.                                             Nordwind Trading Sp. z o.o.
+ul. Papiernicza 4, 00-001 Warszawa                              ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 526-001-12-34                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Lever arch folders, pack of 10                                       3           63,71           191,13
+Printer paper A4, 80g, box of 5 reams                                3           119,55          358,65
+Toner cartridge, black                                               4           354,95          1 419,80
+
+
+
+                                                                Razem netto: 1 969,58 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 453,00 zł
+                                                                Razem brutto: 2 422,58 zł
+
+Termin płatności: 7 dni od daty wystawienia
+Forma płatności: przelew
+Do zapłaty: 2 422,58 zł
+Bank account: PL77 1020 2950 0000 1111 5370 9787
+
+
+This is a fictional invoice created for a research benchmark.
+

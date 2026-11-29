@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 2,
+  "task": "invoices",
+  "item": "INV_015",
+  "timestamp": "2026-11-25T22:15:32",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0323",
+    "issue_date": "2026-10-04",
+    "due_date": "2026-10-18",
+    "seller_name": "Restauracja Pod Lipami",
+    "seller_tax_id": "7831090123",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 1844.56,
+    "vat_rate": 8,
+    "vat_amount": 147.56,
+    "gross_total": 1992.12
+  },
+  "raw": "{\"invoice_number\":\"INV-2026-0323\",\"issue_date\":\"2026-10-04\",\"due_date\":\"2026-10-18\",\"seller_name\":\"Restauracja Pod Lipami\",\"seller_tax_id\":\"7831090123\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"7792318845\",\"currency\":\"PLN\",\"net_total\":1844.56,\"vat_rate\":8,\"vat_amount\":147.56,\"gross_total\":1992.12}",
+  "metrics": {
+    "wall_time_s": 1.125,
+    "prompt_tokens": 603,
+    "output_tokens": 293,
+    "total_tokens": 896
+  }
+}

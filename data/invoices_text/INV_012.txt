@@ -1,0 +1,30 @@
+FAKTURA VAT nr FV/726/10/2026
+Data wystawienia: 29-10-2026                                    Miejsce wystawienia: Warszawa
+Data sprzedaży: 29-10-2026
+Zamówienie: PO-85138
+
+Sprzedawca:                                                     Nabywca:
+Audit Expert Sp. z o.o.                                         Nordwind Trading Sp. z o.o.
+ul. Rewizyjna 11, 00-002 Warszawa                               ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 527-213-45-67                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Tax advisory, VAT consultation                                       1           2 467,18        2 467,18
+
+
+
+                                                                Razem netto: 2 467,18 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 567,45 zł
+                                                                Razem brutto: 3 034,63 zł
+
+Termin płatności: 30 dni od daty wystawienia
+Forma płatności: przelew
+Do zapłaty: 3 034,63 zł
+Bank account: PL23 1020 7990 0000 4605 7777 4792
+
+
+This is a fictional invoice created for a research benchmark.
+

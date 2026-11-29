@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 3,
+  "task": "invoices",
+  "item": "INV_009",
+  "timestamp": "2026-11-26T13:07:09",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "716/2026/S",
+    "issue_date": "2026-10-02",
+    "due_date": "2026-10-16",
+    "seller_name": "CloudSoft Solutions Sp. z o.o.",
+    "seller_tax_id": "6762067890",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 1093.08,
+    "vat_rate": 23,
+    "vat_amount": 251.41,
+    "gross_total": 1344.49
+  },
+  "raw": "{\"invoice_number\":\"716/2026/S\",\"issue_date\":\"2026-10-02\",\"due_date\":\"2026-10-16\",\"seller_name\":\"CloudSoft Solutions Sp. z o.o.\",\"seller_tax_id\":\"6762067890\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"7792318845\",\"currency\":\"PLN\",\"net_total\":1093.08,\"vat_rate\":23,\"vat_amount\":251.41,\"gross_total\":1344.49}",
+  "metrics": {
+    "wall_time_s": 1.323,
+    "prompt_tokens": 580,
+    "output_tokens": 481,
+    "total_tokens": 1061
+  }
+}

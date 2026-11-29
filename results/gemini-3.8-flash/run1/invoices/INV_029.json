@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_029",
+  "timestamp": "2026-11-25T22:00:18",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "INV-2026-0928",
+    "issue_date": "2026-10-14",
+    "due_date": "2026-10-21",
+    "seller_name": "Kancelaria Prawna Nowicki i Wspólnicy",
+    "seller_tax_id": "7792123456",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "7792318845",
+    "currency": "PLN",
+    "net_total": 2893.45,
+    "vat_rate": 23,
+    "vat_amount": 665.49,
+    "gross_total": 3558.94
+  },
+  "raw": "{\n  \"invoice_number\": \"INV-2026-0928\",\n  \"issue_date\": \"2026-10-14\",\n  \"due_date\": \"2026-10-21\",\n  \"seller_name\": \"Kancelaria Prawna Nowicki i Wspólnicy\",\n  \"seller_tax_id\": \"7792123456\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"7792318845\",\n  \"currency\": \"PLN\",\n  \"net_total\": 2893.45,\n  \"vat_rate\": 23,\n  \"vat_amount\": 665.49,\n  \"gross_total\": 3558.94\n}",
+  "metrics": {
+    "wall_time_s": 5.564,
+    "prompt_tokens": 629,
+    "output_tokens": 208,
+    "total_tokens": 1087
+  }
+}

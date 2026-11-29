@@ -1,0 +1,29 @@
+INVOICE                                                                    Invoice no.: INV-2026-0388
+                                                                           Issue date: 2026-10-08
+                                                                           Your order: PO-31690
+
+
+Seller:                                                         Buyer:
+TechStore Sp. z o.o.                                            Nordwind Trading Sp. z o.o.
+ul. Komputerowa 19, 61-007 Poznań                               ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 7792178901                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+Laptop 14 inch, 16 GB RAM                                            1            4,693.15          4,693.15
+Monitor 27 inch                                                      3            953.81            2,861.43
+Office chair, ergonomic                                              2            774.42            1,548.84
+
+
+
+                                                                Subtotal: 9,103.42 PLN
+                                                                VAT 23%: 2,093.79 PLN
+                                                                TOTAL: 11,197.21 PLN
+
+Payment due: 2026-11-07 (bank transfer)
+Bank account: PL16 1020 2211 0000 1611 9241 7553
+
+
+This is a fictional invoice created for a research benchmark.
+

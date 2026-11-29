@@ -1,0 +1,28 @@
+INVOICE                                                                    Invoice no.: DH-26-00371
+                                                                           Issue date: 2026-10-01
+                                                                           Your order: PO-56983
+
+
+Seller:                                                         Buyer:
+DataHub Analytics GmbH                                          Nordwind Trading Sp. z o.o.
+Musterstraße 5, 10115 Berlin, Germany                           ul. Fikcyjna 12, 61-001 Poznań, Poland
+VAT ID: DE318273645                                             Tax ID (NIP): PL7792318845
+
+
+Description                                                          Qty           Unit price       Net amount
+
+Data analytics platform subscription, October 2026                   1             301.37           301.37
+
+
+
+                                                                Net total: 301.37 EUR
+                                                                VAT: 0.00 EUR (reverse charge)
+                                                                Total due: 301.37 EUR
+
+Reverse charge - VAT to be accounted for by the recipient (Art. 196 Directive 2006/112/EC).
+Payment due: 2026-10-08
+Bank account: DE97 1020 6567 0000 1060 8559 7655
+
+
+This is a fictional invoice created for a research benchmark.
+

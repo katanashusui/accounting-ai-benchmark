@@ -1,0 +1,30 @@
+{
+  "model": "gemini-3.8-flash",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_016",
+  "timestamp": "2026-11-25T21:58:34",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "FV/348/10/2026",
+    "issue_date": "2026-10-17",
+    "due_date": "2026-10-24",
+    "seller_name": "BiuroMax Sp. z o.o.",
+    "seller_tax_id": "526-001-12-34",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "779-231-88-45",
+    "currency": "PLN",
+    "net_total": 1969.58,
+    "vat_rate": 23,
+    "vat_amount": 453.0,
+    "gross_total": 2422.58
+  },
+  "raw": "{\n  \"invoice_number\": \"FV/348/10/2026\",\n  \"issue_date\": \"2026-10-17\",\n  \"due_date\": \"2026-10-24\",\n  \"seller_name\": \"BiuroMax Sp. z o.o.\",\n  \"seller_tax_id\": \"526-001-12-34\",\n  \"buyer_name\": \"Nordwind Trading Sp. z o.o.\",\n  \"buyer_tax_id\": \"779-231-88-45\",\n  \"currency\": \"PLN\",\n  \"net_total\": 1969.58,\n  \"vat_rate\": 23,\n  \"vat_amount\": 453.0,\n  \"gross_total\": 2422.58\n}",
+  "metrics": {
+    "wall_time_s": 6.59,
+    "prompt_tokens": 758,
+    "output_tokens": 212,
+    "total_tokens": 1347
+  }
+}

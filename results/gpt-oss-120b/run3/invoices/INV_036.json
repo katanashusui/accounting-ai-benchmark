@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 3,
+  "task": "invoices",
+  "item": "INV_036",
+  "timestamp": "2026-11-26T13:19:05",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "FV/141/10/2026",
+    "issue_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "seller_name": "PolRail Express S.A.",
+    "seller_tax_id": "527-008-90-12",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "779-231-88-45",
+    "currency": "PLN",
+    "net_total": 305.17,
+    "vat_rate": 8,
+    "vat_amount": 24.41,
+    "gross_total": 329.58
+  },
+  "raw": "{\"invoice_number\":\"FV/141/10/2026\",\"issue_date\":\"2026-10-25\",\"due_date\":\"2026-11-08\",\"seller_name\":\"PolRail Express S.A.\",\"seller_tax_id\":\"527-008-90-12\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"779-231-88-45\",\"currency\":\"PLN\",\"net_total\":305.17,\"vat_rate\":8,\"vat_amount\":24.41,\"gross_total\":329.58}",
+  "metrics": {
+    "wall_time_s": 1.8,
+    "prompt_tokens": 650,
+    "output_tokens": 499,
+    "total_tokens": 1149
+  }
+}

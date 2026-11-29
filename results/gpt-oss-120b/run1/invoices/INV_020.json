@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "backend": "openai",
+  "run": 1,
+  "task": "invoices",
+  "item": "INV_020",
+  "timestamp": "2026-11-25T18:55:36",
+  "parse_ok": true,
+  "parsed": {
+    "invoice_number": "DH-26-00955",
+    "issue_date": "2026-10-16",
+    "due_date": "2026-11-15",
+    "seller_name": "DataHub Analytics GmbH",
+    "seller_tax_id": "DE318273645",
+    "buyer_name": "Nordwind Trading Sp. z o.o.",
+    "buyer_tax_id": "PL7792318845",
+    "currency": "EUR",
+    "net_total": 459.9,
+    "vat_rate": 0,
+    "vat_amount": 0.0,
+    "gross_total": 459.9
+  },
+  "raw": "{\"invoice_number\":\"DH-26-00955\",\"issue_date\":\"2026-10-16\",\"due_date\":\"2026-11-15\",\"seller_name\":\"DataHub Analytics GmbH\",\"seller_tax_id\":\"DE318273645\",\"buyer_name\":\"Nordwind Trading Sp. z o.o.\",\"buyer_tax_id\":\"PL7792318845\",\"currency\":\"EUR\",\"net_total\":459.90,\"vat_rate\":0,\"vat_amount\":0.0,\"gross_total\":459.90}",
+  "metrics": {
+    "wall_time_s": 1.155,
+    "prompt_tokens": 594,
+    "output_tokens": 424,
+    "total_tokens": 1018
+  }
+}

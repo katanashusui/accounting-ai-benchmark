@@ -1,0 +1,80 @@
+[
+  {
+    "entry_id": "LG-010",
+    "error_type": "wrong_account",
+    "explanation": "Hotel accommodation belongs to 506, not 507"
+  },
+  {
+    "entry_id": "LG-012",
+    "error_type": "vat_calculation",
+    "explanation": "VAT amount does not equal net amount x VAT rate"
+  },
+  {
+    "entry_id": "LG-022",
+    "error_type": "gross_mismatch",
+    "explanation": "Gross amount does not equal net + VAT"
+  },
+  {
+    "entry_id": "LG-030",
+    "error_type": "vat_calculation",
+    "explanation": "VAT amount does not equal net amount x VAT rate"
+  },
+  {
+    "entry_id": "LG-038",
+    "error_type": "wrong_account",
+    "explanation": "Item with net value >= 10,000 PLN must be a fixed asset (011)"
+  },
+  {
+    "entry_id": "LG-049",
+    "error_type": "duplicate",
+    "explanation": "Same vendor, document number and amounts as an earlier entry",
+    "duplicate_of": "LG-036"
+  },
+  {
+    "entry_id": "LG-058",
+    "error_type": "duplicate",
+    "explanation": "Same vendor, document number and amounts as an earlier entry",
+    "duplicate_of": "LG-051"
+  },
+  {
+    "entry_id": "LG-066",
+    "error_type": "wrong_vat_rate",
+    "explanation": "Books are taxed at 5%, not 23%"
+  },
+  {
+    "entry_id": "LG-068",
+    "error_type": "wrong_account",
+    "explanation": "Software / IT services belong to 505, not 504"
+  },
+  {
+    "entry_id": "LG-077",
+    "error_type": "duplicate",
+    "explanation": "Same vendor, document number and amounts as an earlier entry",
+    "duplicate_of": "LG-072"
+  },
+  {
+    "entry_id": "LG-078",
+    "error_type": "gross_mismatch",
+    "explanation": "Gross amount does not equal net + VAT"
+  },
+  {
+    "entry_id": "LG-079",
+    "error_type": "wrong_vat_rate",
+    "explanation": "Accommodation / transport / catering is taxed at 8%, not 23%"
+  },
+  {
+    "entry_id": "LG-082",
+    "error_type": "vat_calculation",
+    "explanation": "VAT amount does not equal net amount x VAT rate"
+  },
+  {
+    "entry_id": "LG-093",
+    "error_type": "gross_mismatch",
+    "explanation": "Gross amount does not equal net + VAT"
+  },
+  {
+    "entry_id": "LG-100",
+    "error_type": "date_outside_period",
+    "explanation": "Posting date is outside the October 2026 period"
+  }
+]

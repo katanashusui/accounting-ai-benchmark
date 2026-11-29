@@ -1,0 +1,30 @@
+FAKTURA VAT nr FV/633/10/2026
+Data wystawienia: 05-10-2026                                    Miejsce wystawienia: Poznań
+Data sprzedaży: 05-10-2026
+Zamówienie: PO-78871
+
+Sprzedawca:                                                     Nabywca:
+Atrium Office Park Sp. z o.o.                                   Nordwind Trading Sp. z o.o.
+ul. Biurowa 10, 61-002 Poznań                                   ul. Fikcyjna 12, 61-001 Poznań, Poland
+NIP: 778-104-56-78                                              NIP: 779-231-88-45
+
+
+Nazwa towaru/usługi                                                  Ilość       Cena netto      Wartość netto
+
+Office rent, October 2026                                            1           8 000,00        8 000,00
+
+
+
+                                                                Razem netto: 8 000,00 zł
+                                                                Stawka VAT: 23%
+                                                                Kwota VAT: 1 840,00 zł
+                                                                Razem brutto: 9 840,00 zł
+
+Termin płatności: 19-10-2026
+Forma płatności: przelew
+Do zapłaty: 9 840,00 zł
+Bank account: PL21 1020 2567 0000 8690 1729 4741
+
+
+This is a fictional invoice created for a research benchmark.
+

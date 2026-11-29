@@ -1,0 +1,28 @@
+INVOICE                                                                    Invoice no.: INV-2026-0216
+                                                                           Issue date: 2026-10-03
+                                                                           Your order: PO-31864
+
+
+Seller:                                                         Buyer:
+CloudSoft Solutions Sp. z o.o.                                  Nordwind Trading Sp. z o.o.
+ul. Chmurna 8, 30-001 Kraków                                    ul. Fikcyjna 12, 61-001 Poznań, Poland
+Tax ID (NIP): 6762067890                                        Tax ID (NIP): 7792318845
+
+
+Description                                                          Qty          Unit price        Net amount
+
+IT support, 6 hours                                                  1            745.51            745.51
+Cloud server hosting, October 2026                                   1            771.67            771.67
+
+
+
+                                                                Subtotal: 1,517.18 PLN
+                                                                VAT 23%: 348.95 PLN
+                                                                TOTAL: 1,866.13 PLN
+
+Payment due: 2026-11-02 (bank transfer)
+Bank account: PL60 1020 9394 0000 6019 8995 4357
+
+
+This is a fictional invoice created for a research benchmark.
+
